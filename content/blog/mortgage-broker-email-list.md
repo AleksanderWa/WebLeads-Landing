@@ -75,8 +75,6 @@ Independent shops tend to keep their Maps listing current. One limit you should 
 
 You can do this by hand on Google Maps, just slowly. A [Google Maps scraper](/google-maps-scraper) speeds up the collection part. Here's the workflow in WebLeads.
 
-The same steps apply when you are building a list of dental practices, covered in the [dentist email list](/blog/dentist-email-list) guide.
-
 ### Step 1: Search one city at a time
 
 Enter "mortgage brokers" and select a search radius around Tampa to cover the city and its suburbs. WebLeads pulls fresh results from Google Maps every time you run a search, so a shop that opened recently shows up and one that closed won't.
@@ -104,7 +102,7 @@ Be realistic here. Decision maker emails need a website, and coverage is partial
 
 Owner emails are rarely printed on a brokerage site. When you unlock a decision maker, WebLeads guesses the likely email from the domain's pattern (for example `firstname@brokerage.com`) and checks it with SMTP verification. Coverage is partial, so some decision makers come back with no email.
 
-The same method works in any niche. It's how the [contractor email list](/blog/contractor-email-list) and [accountant email list](/blog/accountant-email-list) guides build their lists, and the [real estate agent email list](/blog/real-estate-agent-email-list) post compares it with directory and MLS based approaches.
+The same method works in any niche. It's how the [contractor email list](/blog/contractor-email-list) and [accountant email list](/blog/accountant-email-list) guides build their lists, the [dentist email list](/blog/dentist-email-list) guide applies it to dental practices, and the [real estate agent email list](/blog/real-estate-agent-email-list) post compares it with directory and MLS based approaches.
 
 ### Step 5: Export to CSV
 

@@ -617,6 +617,10 @@ export default function MarketingAgencyLeadsPage() {
             <Link href="/blog/marketing-agency-leads" className="text-brand-primary underline hover:text-brand-primary/80">
               Read our marketing agency leads guide →
             </Link>
+            {" · "}
+            <Link href="/blog/dentist-email-list" className="text-brand-primary underline hover:text-brand-primary/80">
+              Dentist email list guide
+            </Link>
           </p>
           <p className="text-gray-500 text-sm">
             Also useful:{" "}
@@ -630,10 +634,6 @@ export default function MarketingAgencyLeadsPage() {
             {" · "}
             <Link href="/local-lead-generation" className="text-brand-primary underline hover:text-brand-primary/80">
               Lead generation software
-            </Link>
-            {" · "}
-            <Link href="/blog/dentist-email-list" className="text-brand-primary underline hover:text-brand-primary/80">
-              Building a list of dental practices
             </Link>
           </p>
         </div>

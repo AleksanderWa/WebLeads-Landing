@@ -133,8 +133,6 @@ Some real estate Facebook groups have agent directories. Agents often post their
 
 ## Method 4: Manual Prospecting Plus Tools (Google Maps, Email Finder)
 
-If you also prospect other local niches, the [dentist mailing list](/blog/dentist-email-list) post shows the Google Maps method applied to dental practices.
-
 Here's a more automated approach: use Google Maps to find brokerages and agent offices, then use email finder tools to get the agents' emails.
 
 **How to do it:**
@@ -164,6 +162,8 @@ This method combines manual research with automation. You're finding the offices
 **Cost:** $50-200 depending on which email finder tool you choose
 
 **Best for:** Teams willing to invest in tools for better data accuracy
+
+If you also prospect other local niches, the [dentist email list](/blog/dentist-email-list) post shows the Google Maps method applied to dental practices.
 
 ---
 
