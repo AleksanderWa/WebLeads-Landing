@@ -6,6 +6,7 @@ date: "2026-12-02"
 excerpt: "Practices get sold, dentists retire, and bought files get resold to everyone. Here's how to build a dentist email list you can actually send to."
 author: "WebLeads Team"
 tags: ["dentist email list", "dentist mailing list", "dental email list", "dental practice email list", "dental marketing"]
+image: "https://8rmdw9if1vt4amdl.public.blob.vercel-storage.com/dentists_email_list.jpg"
 cta_headline: "Need a fresh dentist email list?"
 cta_description: "Search dental practices by city. Get phones, websites, and owner emails where available."
 cta_button_text: "Start your trial"
