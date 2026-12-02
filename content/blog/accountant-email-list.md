@@ -136,7 +136,7 @@ This process works. It is also slow when done by hand at scale.
 
 Manually searching Google Maps, copying firm names, hunting websites for partner emails, and verifying each one takes hours per 100 contacts. Across multiple cities, it becomes a full-time research job.
 
-[Accountant email list tools](/accountant-email-list) automate the sourcing part. You enter a search (accounting firm type + city), and the tool:
+[Accountant email list tools](/find-email-addresses) automate the sourcing part. You enter a search (accounting firm type + city), and the tool:
 
 1. Searches Google Maps in real time
 2. Returns firm name, address, phone, website, and Google rating
@@ -172,7 +172,7 @@ A good list is only half the job. What you send determines what you get back.
 
 ### Where WebLeads Fits
 
-[WebLeads](/accountant-email-list) runs a live Google Maps search when you submit a query. You define the location and firm type, and it returns current results, with decision-maker emails you can unlock for each firm that has a website. Owner emails are SMTP checked when you unlock them, and every other email gets a confidence score. No pre-compiled list. No shared data.
+[WebLeads](/find-email-addresses) runs a live Google Maps search when you submit a query. You define the location and firm type, and it returns current results, with decision-maker emails you can unlock for each firm that has a website. Owner emails are SMTP checked when you unlock them, and every other email gets a confidence score. No pre-compiled list. No shared data.
 
 Plans are {{price.starter}}, {{price.growth}}, and {{price.scale}} per month depending on search volume. Starter and Growth start with a {{trial.days}}-day trial ({{trialFee.starter}} and {{trialFee.growth}}).
 
