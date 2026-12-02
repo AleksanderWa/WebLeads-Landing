@@ -24,7 +24,7 @@ faq:
   - question: "What does verified email mean?"
     answer: "A verified email has been checked against the mail server that handles that domain. The verifier confirms the mailbox exists before you send anything to it. Verified emails are far less likely to hard bounce, which protects your sender reputation."
   - question: "How fresh is the data from Google Maps tools?"
-    answer: "It depends on the tool. WebLeads pulls from Google Maps and online directories in real time every time you run a search. You are not querying a stored snapshot from months ago. If a business opened last week and is already listed, it will show up."
+    answer: "It depends on the tool. WebLeads pulls from Google Maps in real time every time you run a search. You are not querying a stored snapshot from months ago. If a business opened last week and is already listed, it will show up."
 ---
 
 You found the business. You know they need what you sell. Now you need to reach the owner directly.

@@ -204,7 +204,7 @@ Most standalone email verification tools cover step 4 only. You still need to so
 
 This is where the friction adds up. You're paying for a prospecting tool to find businesses, another tool to find their emails, another to verify, then stitching CSVs together manually. That's 3-4 tools and 3-4 points of data quality loss.
 
-Tools like [WebLeads](https://www.webleads.site) are built for this end-to-end flow. Instead of stitching together manual research, Hunter, and ZeroBounce. WebLeads handles business discovery, decision maker contacts (names, titles, professional emails), email verification, and export in one workflow. For local outreach specifically, that consolidation saves real time and money compared to the multi-tool stack.
+Tools like [WebLeads](https://www.webleads.site) are built for this end-to-end flow. Instead of stitching together manual research, Hunter, and ZeroBounce, WebLeads handles business discovery, decision maker contacts (names, titles, professional emails), email verification, and export in one workflow. For local outreach specifically, that consolidation saves real time and money compared to the multi-tool stack.
 
 If you only need one-off verification of contacts you found through other means, any of the standalone tools above will serve you fine. If local prospecting is your primary use case and you're doing it at volume, the integrated approach is worth evaluating.
 

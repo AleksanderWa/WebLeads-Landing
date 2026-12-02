@@ -111,7 +111,7 @@ Here's a realistic overview of the main options, organized by use case rather th
 |---|---|---|---|---|
 | **Apollo.io** | SaaS/tech outbound | Free + from $59/user/mo | US strong, international limited | Yes |
 | **Hunter.io** | Email finding by domain | Subscription from 49€/mo | Domain-based, global | Yes (50 cr/mo) |
-| **WebLeads** | Local business prospecting | Quota-based from {{price.starter}}/mo | Google Maps + online directories, worldwide | Yes |
+| **WebLeads** | Local business prospecting | Quota-based from {{price.starter}}/mo | Google Maps, worldwide | Yes |
 | **Cognism** | Mid-market enterprise | Custom (contact sales) | Europe strong | Demo only |
 | **ZoomInfo** | Large enterprise | Custom (contact sales) | Global, US strongest | Demo only |
 | **Outscraper** | Developer/bulk scraping | Pay-as-you-go | Google Maps-based | Yes |
@@ -138,13 +138,13 @@ It doesn't help with business discovery. You can't search "plumbers in Miami" - 
 **Best for:** Enriching an existing company list with verified contact emails. Not useful for building the list in the first place.
 
 ### WebLeads
-WebLeads is built around Google Maps and online directories for discovering listings, which makes it effective specifically for local business prospecting. You search by business type and location (city, region, or radius), and it pulls current business data including name, address, phone, website, emails, social media, and decision maker information.
+WebLeads is built around Google Maps for discovering listings, which makes it effective specifically for local business prospecting. You search by business type and location (city, region, or radius), and it pulls current business data including name, address, phone, website, emails, social media, and decision maker information.
 
 The decision maker feature is the differentiator for cold outreach: WebLeads surfaces names, roles, and professional emails for key contacts at each business, not just a generic `info@` address. Email verification is built in (syntax, domain existence, MX record checks), with full verification available on demand.
 
 Pricing starts at {{price.starter}}/month (Starter, {{limit.starter.resultsPerSearch}} results per search), up to {{price.scale}}/month (Scale, {{limit.scale.resultsPerSearch}} results per search). Starter and Growth start with a {{trial.days}}-day trial ({{trialFee.starter}} and {{trialFee.growth}}) to test the product before committing. Export to CSV, Excel, or via API.
 
-For WebLeads, businesses that are not discoverable on Google Maps or major online directories may not appear, and data quality depends on how well-maintained each listing is.
+For WebLeads, businesses that are not listed on Google Maps may not appear, and data quality depends on how well-maintained each listing is.
 
 **Best for:** Finding local businesses by niche and location, building contact lists for cold outreach with verified decision maker emails.
 
@@ -169,10 +169,10 @@ If you want to find sales leads in a specific city and niche, you do not need a 
 1. **Search a business type and a place.** For example "dentists in Austin" or "roofers within 30 miles of Denver".
 2. **Collect the listings.** Each result gives you the business name, address, phone, website and category.
 3. **Filter before you reach out.** Keep the businesses that fit your offer, such as ones with a website you can pitch on, or review counts that suggest an active business.
-4. **Find the owner's email where there is a website.** WebLeads looks for the owner or manager and a professional email on the business website. Businesses without a website will not return an email, so plan to call them instead.
-5. **Verify, then export.** Check addresses before sending and export to CSV.
+4. **Find the owner's email where there is a website.** WebLeads looks for the owner or manager (names usually come from the site or its about page) and a professional email on the business website. Businesses without a website will not return an email, so plan to call them instead.
+5. **Verify the emails, then export.** Verify before sending and export to CSV.
 
-WebLeads works from Google Maps data only, so a business that is not listed there will not show up. It is also a paid trial, not a free one: Starter starts with a {{trial.days}}-day trial for {{trialFee.starter}}, then plans run {{price.starter}}, {{price.growth}} and {{price.scale}} per month. For a step-by-step version, see the [local lead generation guide](/blog/local-lead-generation-complete-guide) and the [Google Maps scraper](/google-maps-scraper) page.
+WebLeads works from Google Maps data only, so a business that is not listed there will not show up. It is also a paid trial, not a free one: {{trial.days}} days for {{trialFee.starter}} on Starter, then plans run {{price.starter}}, {{price.growth}} and {{price.scale}} per month. For the full workflow, see the [local lead generation guide](/blog/local-lead-generation-complete-guide) and the [Google Maps scraper](/google-maps-scraper) page.
 
 ## How to Build a Simple Prospecting Stack
 
