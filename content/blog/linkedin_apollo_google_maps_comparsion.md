@@ -231,4 +231,4 @@ Apollo.io is excellent for enterprise B2B sales - but it wasn't built for local 
 
 LinkedIn Sales Navigator is best-in-class for relationship-led, LinkedIn-native sales - but most local business owners don't live there.
 
-If you're selling to local businesses - any niche, any location - you need a tool built for that specific problem. [WebLeads](https://webleads.site) lets you search any business type in any location and get fresh contact data from Google Maps, including decision maker contacts and SMTP-checked emails where a website is available. Start your trial and see the difference.
+If you're selling to local businesses, any niche, any location, you need a tool built for that specific problem. [WebLeads](https://www.webleads.site) lets you search any business type in any location and get fresh contact data from Google Maps, including decision maker contacts and SMTP-checked emails where a website is available. Start your trial and see the difference.

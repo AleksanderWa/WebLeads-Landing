@@ -151,7 +151,7 @@ The result: a spreadsheet of current real estate professionals ready for role-sp
 
 **No old data. No dead emails. No hours spent on verification.** Just current, active people you can reach with a message that fits their role.
 
-If you also need email addresses for mortgage brokers or lenders in your market, the same approach works for [mortgage lenders and related pros](/real-estate-leads).
+If you also need email addresses for mortgage brokers or lenders in your market, the same approach works for [mortgage lenders and related pros](/real-estate-leads). For a full walkthrough, see the [mortgage broker email list](/blog/mortgage-broker-email-list) guide.
 
 ## Verification Matters: Check Before You Send
 

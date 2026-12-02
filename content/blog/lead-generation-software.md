@@ -187,4 +187,4 @@ Most lead generation software was not built for local prospecting. Enterprise da
 
 If you're looking for a starting point, start a trial of WebLeads. Real data, no sales call, cancel anytime.
 
-[Start your {{trial.days}}-day trial](https://webleads.site).
+[Start your {{trial.days}}-day trial](https://www.webleads.site).

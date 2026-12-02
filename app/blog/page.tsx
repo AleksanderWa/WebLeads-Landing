@@ -7,6 +7,9 @@ import { Metadata } from 'next'
 export const metadata: Metadata = {
   title: 'Blog - WebLeads',
   description: 'Practical guides on local lead generation, Google Maps scraping, B2B prospecting, and cold outreach — built for small businesses and agencies.',
+  alternates: {
+    canonical: 'https://www.webleads.site/blog',
+  },
 }
 
 export default async function BlogPage() {

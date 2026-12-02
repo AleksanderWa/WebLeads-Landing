@@ -13,7 +13,7 @@ export function CTABox({
   headline = 'Find local business leads in minutes',
   description = 'Search any business type and location. Get contacts and decision maker emails, ready to export.',
   buttonText = 'Start your trial',
-  buttonUrl = 'https://webleads.site',
+  buttonUrl = 'https://www.webleads.site',
   variant = 'inline',
 }: CTABoxProps) {
   const isEnd = variant === 'end'

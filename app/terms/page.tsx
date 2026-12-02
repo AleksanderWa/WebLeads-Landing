@@ -7,6 +7,9 @@ import { PLAN_PRICING, PRICE_LABEL, TRIAL_CHARGE_DAY, TRIAL_DAYS, TRIAL_FEE_LABE
 export const metadata: Metadata = {
   title: 'Terms of Service - WebLeads',
   description: 'Terms of Service for WebLeads lead generation platform. Learn about our subscription service, data usage policies, and service availability.',
+  alternates: {
+    canonical: 'https://www.webleads.site/terms',
+  },
 }
 
 export default function TermsPage() {

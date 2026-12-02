@@ -8,7 +8,7 @@ author: "WebLeads Team"
 tags: ["find email addresses", "business owner emails", "cold outreach", "lead generation", "email finder"]
 image: "https://8rmdw9if1vt4amdl.public.blob.vercel-storage.com/blog_how_to_find_owner_email.webp"
 cta_headline: "Find local business owner emails at scale"
-cta_description: "Search any business type and location. Get owner names, titles, and verified emails from Google Maps and online directories. No stale database."
+cta_description: "Search any business type and location. Get owner names, titles, and verified emails from Google Maps. No stale database."
 cta_button_text: "Start your trial"
 faq:
   - question: "What is the best free way to find a business owner's email?"
@@ -24,7 +24,7 @@ faq:
   - question: "What does verified email mean?"
     answer: "A verified email has been checked against the mail server that handles that domain. The verifier confirms the mailbox exists before you send anything to it. Verified emails are far less likely to hard bounce, which protects your sender reputation."
   - question: "How fresh is the data from Google Maps tools?"
-    answer: "It depends on the tool. WebLeads pulls from Google Maps and online directories in real time every time you run a search. You are not querying a stored snapshot from months ago. If a business opened last week and is already listed, it will show up."
+    answer: "It depends on the tool. WebLeads pulls from Google Maps in real time every time you run a search. You are not querying a stored snapshot from months ago. If a business opened last week and is already listed, it will show up."
 ---
 
 You found the business. You know they need what you sell. Now you need to reach the owner directly.
@@ -61,7 +61,7 @@ Google Maps is the most current local business directory on the internet. Owners
 
 Most Google Maps scrapers pull basic contact info from the listing. A few go further and crawl the business website to find actual owner email addresses.
 
-**[WebLeads](https://webleads.site/find-email-addresses)** is built specifically for this workflow. It searches Google Maps and online directories in real time (not from a stored database), crawls business websites to find contact emails, identifies decision maker names and roles (owner, manager, and similar titles), SMTP checks owner emails when you unlock them, and gives every other email a confidence score. No third-party verifier needed.
+**[WebLeads](https://www.webleads.site/find-email-addresses)** is built specifically for this workflow. It searches Google Maps in real time (not from a stored database), crawls business websites to find contact emails, identifies decision maker names and roles (owner, manager, and similar titles), SMTP checks owner emails when you unlock them, and gives every other email a confidence score. No third-party verifier needed.
 
 You run a search like "HVAC contractors in Dallas" or "digital marketing agencies in Seattle" and get a list of matching businesses with owner names, titles, and verified emails.
 
@@ -76,7 +76,7 @@ You run a search like "HVAC contractors in Dallas" or "digital marketing agencie
 Starter and Growth start with a {{trial.days}}-day trial ({{trialFee.starter}} and {{trialFee.growth}}), then renew at the monthly price. Scale has no trial.
 
 **Pros:**
-- Fresh data pulled from Google Maps and online directories on each search, not a database snapshot
+- Fresh data pulled from Google Maps on each search, not a database snapshot
 - Returns decision maker names and titles, not just email addresses
 - Built-in email verification
 - Scales well for ongoing local prospecting
@@ -284,7 +284,7 @@ A verified email has been checked against the mail server that handles that doma
 
 **How fresh is the data from Google Maps tools?**
 
-It depends on the tool. WebLeads pulls from Google Maps and online directories in real time every time you run a search. You are not querying a stored snapshot from months ago. If a business opened last week and is already listed, it will show up in your results.
+It depends on the tool. WebLeads pulls from Google Maps in real time every time you run a search. You are not querying a stored snapshot from months ago. If a business opened last week and is already listed, it will show up in your results.
 
 ---
 

@@ -121,7 +121,7 @@ Log the renewal date for every business that gives you one. A list of 40 renewal
 
 Insurance is a regulated business, and outreach rules aren't one size fits all. CAN-SPAM (email), the TCPA (calls and texts) and state insurance licensing and solicitation rules vary, so check with counsel before you run a campaign. The FTC's [CAN-SPAM compliance guide](https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business) is a good plain English starting point for the email side.
 
-For the wider playbook on prospecting local businesses, from territory planning to follow up, see our [local lead generation guide](/blog/local-lead-generation-complete-guide).
+For the wider playbook on prospecting local businesses, from territory planning to follow up, see our [mortgage broker email list](/blog/mortgage-broker-email-list) guide for the same method applied to lenders, and our [local lead generation guide](/blog/local-lead-generation-complete-guide).
 
 ## FAQ
 

@@ -570,4 +570,4 @@ If you are selling to enterprises or building a professional B2B database, Apoll
 
 Ready to find better leads? Start your {{trial.days}}-day trial of WebLeads today.
 
-[Start your trial](https://webleads.site)
+[Start your trial](https://www.webleads.site)
