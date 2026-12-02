@@ -631,6 +631,10 @@ export default function MarketingAgencyLeadsPage() {
             <Link href="/local-lead-generation" className="text-brand-primary underline hover:text-brand-primary/80">
               Lead generation software
             </Link>
+            {" · "}
+            <Link href="/blog/dentist-email-list" className="text-brand-primary underline hover:text-brand-primary/80">
+              Building a list of dental practices
+            </Link>
           </p>
         </div>
       </section>

@@ -74,6 +74,8 @@ You're targeting specific companies and job titles in a defined industry. You ne
 ### Type 2: Local Business Prospecting
 You're targeting businesses in a specific city or region by type: plumbers in Chicago, marketing agencies in Warsaw, dentists in Manchester. You care less about firmographic data and more about: does this business exist, do they have an email, who runs it, and can I verify that email before sending. Volume tends to be higher and the data landscape looks completely different.
 
+Dental practices are a common example, and there is a full walkthrough for building a [dental practice email list](/blog/dentist-email-list) from Google Maps.
+
 Most B2B lead generation guides only cover Type 1. If you're doing Type 2, half the tools they recommend either don't have local business data at all, or have coverage that's stale and incomplete outside major US metro areas.
 
 This guide covers both, but gives honest attention to the local prospecting use case that most guides ignore.

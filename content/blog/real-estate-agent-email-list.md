@@ -133,6 +133,8 @@ Some real estate Facebook groups have agent directories. Agents often post their
 
 ## Method 4: Manual Prospecting Plus Tools (Google Maps, Email Finder)
 
+If you also prospect other local niches, the [dentist mailing list](/blog/dentist-email-list) post shows the Google Maps method applied to dental practices.
+
 Here's a more automated approach: use Google Maps to find brokerages and agent offices, then use email finder tools to get the agents' emails.
 
 **How to do it:**

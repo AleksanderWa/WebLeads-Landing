@@ -65,6 +65,8 @@ The decision maker at an accounting firm is the owner, managing partner, or offi
 
 The same list is sold to dozens of other vendors. The CPA who owns Reed Accounting Group is already getting pitched by competing software vendors, insurance brokers, and service providers who bought the same data. Your outreach is noise in an inbox full of identical approaches.
 
+The same logic applies to other practice-based niches. If you sell to dental practices, the [dentist email list](/blog/dentist-email-list) guide covers how to build a fresh one.
+
 Response rates on purchased accountant lists routinely fall below 1%. That is a math problem, not a messaging problem.
 
 ## A Better Approach: Search Google Maps for Active Accounting Firms

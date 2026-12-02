@@ -75,6 +75,8 @@ Independent shops tend to keep their Maps listing current. One limit you should 
 
 You can do this by hand on Google Maps, just slowly. A [Google Maps scraper](/google-maps-scraper) speeds up the collection part. Here's the workflow in WebLeads.
 
+The same steps apply when you are building a list of dental practices, covered in the [dentist email list](/blog/dentist-email-list) guide.
+
 ### Step 1: Search one city at a time
 
 Enter "mortgage brokers" and select a search radius around Tampa to cover the city and its suburbs. WebLeads pulls fresh results from Google Maps every time you run a search, so a shop that opened recently shows up and one that closed won't.
