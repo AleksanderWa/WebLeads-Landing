@@ -102,13 +102,13 @@ Be realistic here. Decision maker emails need a website, and coverage is partial
 
 Owner emails are rarely printed on a brokerage site. When you unlock a decision maker, WebLeads guesses the likely email from the domain's pattern (for example `firstname@brokerage.com`) and checks it with SMTP verification. Coverage is partial, so some decision makers come back with no email.
 
-The same method works in any niche. It's how the [contractor email list](/blog/contractor-email-list) and [accountant email list](/blog/accountant-email-list) guides build their lists, the [dentist email list](/blog/dentist-email-list) guide applies it to dental practices, and the [real estate agent email list](/blog/real-estate-agent-email-list) post compares it with directory and MLS based approaches.
+The same method works in any niche. It's how the [contractor email list](/blog/contractor-email-list) and [accountant email list](/blog/accountant-email-list) guides build their lists, and the [real estate agent email list](/blog/real-estate-agent-email-list) post compares it with directory and MLS based approaches.
 
 ### Step 5: Export to CSV
 
 Export the list and load it into whichever sequencer you use. Keep columns for city and any Website Match term, so you can segment your copy later.
 
-If you'd rather see the full picture for this vertical, our page on [prospecting mortgage brokerages by city](/mortgage-leads) covers what the search returns and how it fits into outreach.
+If you'd rather see the full picture for this vertical, our page on [prospecting mortgage brokerages by city](/mortgage-leads) covers what the search returns and how it fits into outreach. The same Google Maps method also works for other practice types, as in this [dentist email list](/blog/dentist-email-list) guide.
 
 ## Verify before sending
 
