@@ -49,6 +49,11 @@ const nextConfig = {
         permanent: true,
       },
       {
+        source: '/accountant-email-list',
+        destination: '/blog/accountant-email-list',
+        permanent: true,
+      },
+      {
         source: '/blog/sales-prospecting-tools',
         destination: '/blog/best-sales-prospecting-tools',
         permanent: true,
