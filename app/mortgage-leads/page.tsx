@@ -351,6 +351,8 @@ export default function MortgageLeadsPage() {
                   <Link href="/real-estate-leads" className="text-brand-accent hover:underline">real estate leads</Link>
                   {" · "}
                   <Link href="/local-lead-generation" className="text-brand-accent hover:underline">local lead generation</Link>
+                  {" · "}
+                  <Link href="/blog/mortgage-broker-email-list" className="text-brand-accent hover:underline">mortgage broker email list guide</Link>
                 </p>
               </div>
             </div>

@@ -12,7 +12,7 @@ export function BlogStickyCTA({
   headline = 'Building a local prospect list?',
   description = 'WebLeads finds businesses by type and location, surfaces decision maker contacts, and scores emails, all in one workflow.',
   buttonText = 'Start your trial',
-  buttonUrl = 'https://webleads.site',
+  buttonUrl = 'https://www.webleads.site',
 }: BlogStickyCTAProps) {
   return (
     <div className="rounded-xl shadow-md border border-brand-primary/5 bg-white/80 backdrop-blur-sm p-5 text-center">

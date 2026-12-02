@@ -49,6 +49,11 @@ const nextConfig = {
         permanent: true,
       },
       {
+        source: '/blog/sales-prospecting-tools',
+        destination: '/blog/best-sales-prospecting-tools',
+        permanent: true,
+      },
+      {
         source: '/blog/hunter-io-alternative',
         destination: '/alternatives/hunter-io-alternatives',
         permanent: true,

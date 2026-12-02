@@ -102,7 +102,7 @@ Be realistic here. Decision maker emails need a website, and coverage is partial
 
 Owner emails are rarely printed on a brokerage site. When you unlock a decision maker, WebLeads guesses the likely email from the domain's pattern (for example `firstname@brokerage.com`) and checks it with SMTP verification. Coverage is partial, so some decision makers come back with no email.
 
-The same method works in any niche. It's how the [contractor email list](/blog/contractor-email-list) and [accountant email list](/blog/accountant-email-list) guides build their lists, and the [real estate agent email list](/blog/real-estate-agent-email-list) post compares it with directory and MLS based approaches.
+The same method works in any niche. It's how the [contractor email list](/blog/contractor-email-list) and [accountant email list](/blog/accountant-email-list) guides build their lists (insurance agents selling to small businesses can follow the [commercial insurance leads](/blog/commercial-insurance-leads) version), and the [real estate agent email list](/blog/real-estate-agent-email-list) post compares it with directory and MLS based approaches.
 
 ### Step 5: Export to CSV
 

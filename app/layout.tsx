@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   title: 'WebLeads - Find Decision-Maker Emails For Local Businesses',
   description: 'Search any city, any niche. Built for agencies, marketers, and freelancers prospecting local businesses.',
   generator: 'Next.js',
-  metadataBase: new URL('https://webleads.site'),
+  metadataBase: new URL('https://www.webleads.site'),
   alternates: {
     canonical: '/',
   },

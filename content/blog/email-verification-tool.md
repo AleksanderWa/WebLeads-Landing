@@ -204,7 +204,7 @@ Most standalone email verification tools cover step 4 only. You still need to so
 
 This is where the friction adds up. You're paying for a prospecting tool to find businesses, another tool to find their emails, another to verify, then stitching CSVs together manually. That's 3-4 tools and 3-4 points of data quality loss.
 
-Tools like [WebLeads](https://webleads.site) are built for this end-to-end flow. Instead of stitching together manual research, Hunter, and ZeroBounce. WebLeads handles business discovery, decision maker contacts (names, titles, professional emails), email verification, and export in one workflow. For local outreach specifically, that consolidation saves real time and money compared to the multi-tool stack.
+Tools like [WebLeads](https://www.webleads.site) are built for this end-to-end flow. Instead of stitching together manual research, Hunter, and ZeroBounce. WebLeads handles business discovery, decision maker contacts (names, titles, professional emails), email verification, and export in one workflow. For local outreach specifically, that consolidation saves real time and money compared to the multi-tool stack.
 
 If you only need one-off verification of contacts you found through other means, any of the standalone tools above will serve you fine. If local prospecting is your primary use case and you're doing it at volume, the integrated approach is worth evaluating.
 
@@ -266,6 +266,6 @@ Yes. Email verification is a passive technical process: you're not sending anyth
 
 For cold outreach and local prospecting, **Bouncer** and **ZeroBounce** are the strongest standalone verifiers, both in accuracy and catch-all handling. If cost is your main constraint, **Clearout** and **NeverBounce** are solid middle-ground options. **EmailListVerify** works for bulk list hygiene but should be treated with caution on fresh sending domains.
 
-If you're building lists of local businesses and want email verification built into your prospecting workflow rather than as a separate step, [WebLeads](https://webleads.site) is worth a look. You can start a trial and run a search to see how it fits your use case before committing.
+If you're building lists of local businesses and want email verification built into your prospecting workflow rather than as a separate step, [WebLeads](https://www.webleads.site) is worth a look. You can start a trial and run a search to see how it fits your use case before committing.
 
 Most tools on this list offer a free tier. Test two or three against your actual target audience before making a decision, since accuracy varies by domain type and the tool that performs best on SaaS company emails might perform differently on local business domains.

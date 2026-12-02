@@ -61,7 +61,7 @@ Google Maps is the most current local business directory on the internet. Owners
 
 Most Google Maps scrapers pull basic contact info from the listing. A few go further and crawl the business website to find actual owner email addresses.
 
-**[WebLeads](https://webleads.site/find-email-addresses)** is built specifically for this workflow. It searches Google Maps and online directories in real time (not from a stored database), crawls business websites to find contact emails, identifies decision maker names and roles (owner, manager, and similar titles), SMTP checks owner emails when you unlock them, and gives every other email a confidence score. No third-party verifier needed.
+**[WebLeads](https://www.webleads.site/find-email-addresses)** is built specifically for this workflow. It searches Google Maps and online directories in real time (not from a stored database), crawls business websites to find contact emails, identifies decision maker names and roles (owner, manager, and similar titles), SMTP checks owner emails when you unlock them, and gives every other email a confidence score. No third-party verifier needed.
 
 You run a search like "HVAC contractors in Dallas" or "digital marketing agencies in Seattle" and get a list of matching businesses with owner names, titles, and verified emails.
 

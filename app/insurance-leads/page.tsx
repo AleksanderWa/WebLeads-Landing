@@ -307,6 +307,8 @@ export default function InsuranceLeadsPage() {
             <Link href="/google-maps-scraper" className="text-brand-primary underline hover:text-brand-primary/80">Google Maps scraper</Link>
             {" · "}
             <Link href="/email-finder-tools" className="text-brand-primary underline hover:text-brand-primary/80">Email finder tools</Link>
+            {" · "}
+            <Link href="/blog/commercial-insurance-leads" className="text-brand-primary underline hover:text-brand-primary/80">Commercial insurance leads guide</Link>
           </p>
         </div>
       </section>

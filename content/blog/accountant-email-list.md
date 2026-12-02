@@ -147,7 +147,7 @@ You still read the signals to understand who you are targeting. You still write 
 
 The result is a list of current, active accounting firms with the decision maker name and a verified email. Fewer bounces. No shared inbox. No 11-month-old data.
 
-For broader context on outreach to financial professionals, see how teams approach [mortgage leads](/mortgage-leads) using the same Google Maps method. If you are also building email lists across other professional services niches, the approach covered in [how to build a real estate agent email list](/blog/real-estate-agent-email-list) follows the same logic.
+For broader context on outreach to financial professionals, see how teams approach [mortgage leads](/mortgage-leads) using the same Google Maps method. If you are also building email lists across other professional services niches, the approach covered in [how to build a real estate agent email list](/blog/real-estate-agent-email-list) follows the same logic. Two more niches built the same way: the [mortgage broker email list](/blog/mortgage-broker-email-list) guide and the [commercial insurance leads](/blog/commercial-insurance-leads) guide for agents who sell to small businesses.
 
 ## What to Do With the List Once You Have It
 

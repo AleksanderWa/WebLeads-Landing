@@ -81,7 +81,7 @@ This is why local lead generation requires purpose-built tools, not repurposed e
 
 Local lead generation is the core prospecting motion for several types of businesses:
 
-**Marketing agencies** - agencies pitching web design, SEO, PPC, or social media management to local businesses need a constant pipeline of potential clients. The typical motion: find 500 local businesses in a niche, filter by weak online presence (low reviews, no website), reach out with a specific pitch.
+**Marketing agencies** - agencies pitching web design, SEO, PPC, or social media management to local businesses need a constant pipeline of potential clients. The typical motion: find 500 local businesses in a niche, filter by weak online presence (low reviews, no website), reach out with a specific pitch. Here is how to [find businesses without websites](/blog/find-businesses-without-websites) on Google Maps.
 
 **Freelancers** - web designers, copywriters, and SEO consultants prospecting for clients use local lead generation to build lists of businesses in their city (or any city) who might need their services.
 
@@ -299,6 +299,6 @@ Local lead generation isn't complicated, but most people do it wrong - either us
 
 The core process is simple: define your target precisely, collect fresh data, find the decision maker's direct email, verify before sending, and personalize your outreach at the segment level.
 
-If you want to see how this works in practice, [WebLeads](https://webleads.site) lets you start a trial and run your first searches - search any business type in any location and see the results, complete with emails, phone numbers, and decision maker data.
+If you want to see how this works in practice, [WebLeads](https://www.webleads.site) lets you start a trial and run your first searches - search any business type in any location and see the results, complete with emails, phone numbers, and decision maker data.
 
 The businesses are out there. The question is whether your process for finding them is fast enough to matter.

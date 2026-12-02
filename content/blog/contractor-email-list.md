@@ -129,7 +129,7 @@ Result: a confirmed email address for someone who can actually make a decision.
 
 This is the difference between a WebLeads list and a broker list. You have a name, a title, and an email that was tested. Not a generic contact form.
 
-The same discovery-plus-enrichment path is summarized on the [find email addresses](/find-email-addresses) page—useful when you want the full workflow (search limits, filters, exports) without rereading a contractor-only tutorial.
+The same discovery-plus-enrichment path is summarized on the [find email addresses](/find-email-addresses) page—useful when you want the full workflow (search limits, filters, exports) without rereading a contractor-only tutorial. If you sell policies to these businesses, the [commercial insurance leads](/blog/commercial-insurance-leads) guide shows how to pick trades by risk and build the list the same way.
 
 ### Step 4: Export and sequence
 
