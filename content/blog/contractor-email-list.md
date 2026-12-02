@@ -20,6 +20,8 @@ The weak point isn't your product or your pitch. It's the list. Broker lists are
 
 This guide walks through why bought lists fail for contractors, what actually signals an active contractor, and how to build a fresh list from Google Maps with decision maker emails that are SMTP checked when you unlock them. If you are selling *into* trades (software, financing, agency services), not chasing homeowner jobs for your own crew, start with how teams [find contractor prospects to pitch](/blog/contractor-leads); this article zooms in on the email list itself.
 
+Selling to a different local trade or practice? The same method is laid out for a [dental email list](/blog/dentist-email-list).
+
 ## Why Contractor Lists From Data Brokers Fail
 
 Data brokers sell the same model to everyone: compile once, resell many times. For contractors, that model breaks fast.

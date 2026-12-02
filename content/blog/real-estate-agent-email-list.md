@@ -163,6 +163,8 @@ This method combines manual research with automation. You're finding the offices
 
 **Best for:** Teams willing to invest in tools for better data accuracy
 
+If you also prospect other local niches, the [dentist email list](/blog/dentist-email-list) post shows the Google Maps method applied to dental practices.
+
 ---
 
 ## Method 5: Ready-Made List Vendors

@@ -67,6 +67,8 @@ The same list is sold to dozens of other vendors. The CPA who owns Reed Accounti
 
 Response rates on purchased accountant lists routinely fall below 1%. That is a math problem, not a messaging problem.
 
+The same logic applies to other local niches. If you sell to dental practices, the [dentist email list](/blog/dentist-email-list) guide covers how to build a fresh one.
+
 ## A Better Approach: Search Google Maps for Active Accounting Firms
 
 Every active CPA firm and accounting office maintains a Google Maps listing. It is where clients find them and leave reviews. It is one of the most reliable indicators that a firm is currently operating.
