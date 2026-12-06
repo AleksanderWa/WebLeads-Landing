@@ -138,7 +138,7 @@ This process works. It is also slow when done by hand at scale.
 
 Manually searching Google Maps, copying firm names, hunting websites for partner emails, and verifying each one takes hours per 100 contacts. Across multiple cities, it becomes a full-time research job.
 
-[Accountant email list tools](/accountant-email-list) automate the sourcing part. You enter a search (accounting firm type + city), and the tool:
+[Email finder tools](/find-email-addresses) automate the sourcing part. You enter a search (accounting firm type + city), and the tool:
 
 1. Searches Google Maps in real time
 2. Returns firm name, address, phone, website, and Google rating
@@ -149,7 +149,7 @@ You still read the signals to understand who you are targeting. You still write 
 
 The result is a list of current, active accounting firms with the decision maker name and a verified email. Fewer bounces. No shared inbox. No 11-month-old data.
 
-For broader context on outreach to financial professionals, see how teams approach [mortgage leads](/mortgage-leads) using the same Google Maps method. If you are also building email lists across other professional services niches, the approach covered in [how to build a real estate agent email list](/blog/real-estate-agent-email-list) follows the same logic.
+For broader context on outreach to financial professionals, see how teams approach [mortgage leads](/mortgage-leads) using the same Google Maps method. If you are also building email lists across other professional services niches, the approach covered in [how to build a real estate agent email list](/blog/real-estate-agent-email-list) follows the same logic. Two more niches built the same way: the [mortgage broker email list](/blog/mortgage-broker-email-list) guide and the [commercial insurance leads](/blog/commercial-insurance-leads) guide for agents who sell to small businesses.
 
 ## What to Do With the List Once You Have It
 
@@ -174,7 +174,7 @@ A good list is only half the job. What you send determines what you get back.
 
 ### Where WebLeads Fits
 
-[WebLeads](/accountant-email-list) runs a live Google Maps search when you submit a query. You define the location and firm type, and it returns current results, with decision-maker emails you can unlock for each firm that has a website. Owner emails are SMTP checked when you unlock them, and every other email gets a confidence score. No pre-compiled list. No shared data.
+[WebLeads](/google-maps-scraper) runs a live Google Maps search when you submit a query. You define the location and firm type, and it returns current results, with decision-maker emails you can unlock for each firm that has a website. Owner emails are SMTP checked when you unlock them, and every other email gets a confidence score. No pre-compiled list. No shared data.
 
 Plans are {{price.starter}}, {{price.growth}}, and {{price.scale}} per month depending on search volume. Starter and Growth start with a {{trial.days}}-day trial ({{trialFee.starter}} and {{trialFee.growth}}).
 

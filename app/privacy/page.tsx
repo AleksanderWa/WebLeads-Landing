@@ -6,6 +6,9 @@ import type { Metadata } from 'next'
 export const metadata: Metadata = {
   title: 'Privacy Policy - WebLeads',
   description: 'Privacy Policy for WebLeads lead generation platform. Learn about our data collection, processing practices, and your privacy rights.',
+  alternates: {
+    canonical: 'https://www.webleads.site/privacy',
+  },
 }
 
 export default function PrivacyPage() {

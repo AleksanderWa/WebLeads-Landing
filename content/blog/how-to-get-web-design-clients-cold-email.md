@@ -507,7 +507,7 @@ Start this week. Target one city. Send 20 emails. Track the replies.
 
 If you get 1-2 replies (2-5% response rate), you know the workflow works. Then repeat. New city, next week.
 
-**To build your first list:** [Start your trial](https://webleads.site), enough to find and contact 50+ prospects. Trial · No sales call · Cancel anytime.
+**To build your first list:** [Start your {{trial.days}}-day trial ({{trialFee.starter}})](https://www.webleads.site). Paid trial · No sales call · Cancel anytime.
 
 The businesses with bad websites aren't going to fix them on their own. Someone needs to tell them. That someone could be you.
 

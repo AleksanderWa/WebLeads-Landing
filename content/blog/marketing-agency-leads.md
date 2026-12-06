@@ -178,7 +178,7 @@ Here's a basic tech stack for agency prospecting:
 | Clay | Enrichment and list building from multiple sources | From $149/mo |
 | Google Sheets | Track prospect status | Free |
 
-For a more complete rundown of prospecting tools and how they compare, see [sales prospecting tools](/blog/sales-prospecting-tools).
+For a more complete rundown of prospecting tools and how they compare, see [best sales prospecting tools](/blog/best-sales-prospecting-tools).
 
 You don't need all of these. Many agencies run with just a prospecting tool, a cold email platform, and a spreadsheet.
 
@@ -242,4 +242,4 @@ Industries where marketing has a clear, measurable ROI tend to be better clients
 
 ---
 
-Want to see how WebLeads compares to manual research and ZoomInfo for agency prospecting? [See the full breakdown on the marketing agency leads page](/marketing-agency-leads).
+Want to see how WebLeads compares to manual research and ZoomInfo for agency prospecting? [See the full breakdown on the marketing agency leads page](/marketing-agency-leads). Selling web design? Start with the businesses that have no site at all, using this walkthrough on [finding businesses without websites](/blog/find-businesses-without-websites).

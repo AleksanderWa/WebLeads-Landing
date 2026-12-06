@@ -639,6 +639,6 @@ Your choice should depend on your workflow, team size, and budget. All are bette
 
 **Ready to find better leads?**
 
-[Start your trial](https://webleads.site) - Trial · No sales call · Cancel anytime.
+[Start your trial](https://www.webleads.site) - Trial · No sales call · Cancel anytime.
 
 [View WebLeads Pricing](https://www.webleads.site/#pricing)
