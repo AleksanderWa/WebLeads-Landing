@@ -57,7 +57,7 @@ export async function generateMetadata({ params }: BlogPostPageProps): Promise<M
               alt: post.title,
             },
           ]
-        : [{ url: 'https://www.webleads.site/og-default.png', width: 1200, height: 630 }],
+        : [{ url: 'https://www.webleads.site/og-image.png', width: 1200, height: 630 }],
     },
     twitter: {
       card: 'summary_large_image',
@@ -65,7 +65,7 @@ export async function generateMetadata({ params }: BlogPostPageProps): Promise<M
       description: seoDescription,
       images: post.image
         ? [post.image.startsWith('http') ? post.image : `https://www.webleads.site${post.image}`]
-        : ['https://www.webleads.site/og-default.png'],
+        : ['https://www.webleads.site/og-image.png'],
     },
   }
 }

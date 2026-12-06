@@ -108,7 +108,7 @@ The same method works in any niche. It's how the [contractor email list](/blog/c
 
 Export the list and load it into whichever sequencer you use. Keep columns for city and any Website Match term, so you can segment your copy later.
 
-If you'd rather see the full picture for this vertical, our page on [prospecting mortgage brokerages by city](/mortgage-leads) covers what the search returns and how it fits into outreach.
+If you'd rather see the full picture for this vertical, our page on [prospecting mortgage brokerages by city](/mortgage-leads) covers what the search returns and how it fits into outreach. The same Google Maps method also works for other practice types, as in this [dentist email list](/blog/dentist-email-list) guide.
 
 ## Verify before sending
 

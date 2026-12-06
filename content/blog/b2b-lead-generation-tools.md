@@ -76,6 +76,8 @@ You're targeting businesses in a specific city or region by type: plumbers in Ch
 
 Most B2B lead generation guides only cover Type 1. If you're doing Type 2, half the tools they recommend either don't have local business data at all, or have coverage that's stale and incomplete outside major US metro areas.
 
+Dental practices are one example, and there is a full walkthrough for building a [dental practice email list](/blog/dentist-email-list) from Google Maps.
+
 This guide covers both, but gives honest attention to the local prospecting use case that most guides ignore.
 
 Stack this with the playbook in [local lead generation: complete guide](/blog/local-lead-generation-complete-guide). For stack-wide tool picks, compare [sales prospecting tools](/blog/sales-prospecting-tools) and [best sales prospecting tools](/blog/best-sales-prospecting-tools). Where Apollo breaks down for plumbers and dentists, see [Apollo alternatives for local lead generation](/blog/apollo-alternatives-local-lead-generation).
