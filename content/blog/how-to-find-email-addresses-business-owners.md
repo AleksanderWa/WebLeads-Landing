@@ -14,7 +14,7 @@ faq:
   - question: "What is the best free way to find a business owner's email?"
     answer: "Manual website crawling is the most reliable free method. Visit the business website and check the contact page, about page, and footer. Many small business owners publish their direct email openly. WebLeads also offers a {{trial.days}}-day trial if you want to try a tool."
   - question: "How do I find a local business owner's email, not just a generic contact address?"
-    answer: "Generic contact@ addresses often go to staff with no buying authority. To reach the owner specifically, use a tool that identifies decision maker names and roles. WebLeads pulls owner and manager names from Google Maps and online directory listings and cross-references them with emails found on the business website."
+    answer: "Generic contact@ addresses often go to staff with no buying authority. To reach the owner specifically, use a tool that identifies decision maker names and roles. WebLeads starts from Google Maps listings, finds owner and manager names, and cross-references them with emails found on the business website."
   - question: "Does Hunter.io work for finding small business owners?"
     answer: "Hunter works best for professional companies with multiple employees and public email footprints. For local businesses like plumbers or restaurant owners, their domains often have little or no data in Hunter's database. A Google Maps tool is better suited for local outreach."
   - question: "How do I verify an email address before sending?"
@@ -236,7 +236,7 @@ If the record is redacted, you will see a privacy proxy address. That will not h
 | 5 to 10 high-value targets, want thorough research | Method 4: Manual website crawling |
 | Nothing else worked, small business with an old domain | Method 5: WHOIS lookup |
 
-For most people doing local outreach at volume, Method 1 (Google Maps scraping) is the most practical option. Methods 2 through 5 either do not scale or do not work well for local small businesses that are not indexed in professional databases.
+For most people doing local outreach at volume, Method 1 (Google Maps scraping) is the most practical option. Methods 2 through 5 either do not scale or do not work well for local small businesses that are not indexed in professional databases. If you are still working out [where to find leads](/blog/best-sales-prospecting-tools), start with that comparison.
 
 For larger B2B companies where you already know your targets, Hunter.io combined with LinkedIn research covers most cases.
 
@@ -264,7 +264,7 @@ Manual website crawling is the most reliable free method. Visit the business web
 
 **How do I find a local business owner's email specifically, not a generic contact address?**
 
-Generic contact addresses often go to staff who have no buying authority. To reach the owner specifically, you need a tool that identifies decision maker names and roles. WebLeads pulls owner and manager names from Google Maps and online directory listings and cross-references them with emails found on the business website. See the [find email addresses page](/find-email-addresses) for details on how this workflow runs.
+Generic contact addresses often go to staff who have no buying authority. To reach the owner specifically, you need a tool that identifies decision maker names and roles. WebLeads starts from Google Maps listings, finds owner and manager names, and cross-references them with emails found on the business website. See the [find email addresses page](/find-email-addresses) for details on how this workflow runs.
 
 **Does Hunter.io work for finding small business owners?**
 

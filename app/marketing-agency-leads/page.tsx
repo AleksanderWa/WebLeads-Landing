@@ -62,7 +62,7 @@ export default function MarketingAgencyLeadsPage() {
     "@context": "https://schema.org",
     "@type": "Product",
     "name": "WebLeads: Marketing Agency Lead Generation",
-    "description": "WebLeads finds local businesses on Google Maps and online directories with emails, phone numbers, and decision maker names. Built for marketing agencies doing cold outreach to local business clients.",
+    "description": "WebLeads finds local businesses on Google Maps with emails, phone numbers, and decision maker names. Built for marketing agencies doing cold outreach to local business clients.",
     "brand": {
       "@type": "Brand",
       "name": "WebLeads"

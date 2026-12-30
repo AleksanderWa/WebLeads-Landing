@@ -14,6 +14,7 @@ export interface BlogPost {
   slug: string
   title: string
   date: string
+  updated?: string
   excerpt: string
   content: string
   readingTime: string
@@ -48,6 +49,7 @@ export function getAllPosts(): BlogPost[] {
         slug,
         title: data.title || slug,
         date: data.date || new Date().toISOString(),
+        updated: data.updated,
         excerpt: data.excerpt || content.substring(0, 160) + '...',
         content,
         readingTime: readTime.text,
@@ -79,6 +81,7 @@ export function getPostBySlug(slug: string): BlogPost | null {
       slug,
       title: data.title || slug,
       date: data.date || new Date().toISOString(),
+      updated: data.updated,
       excerpt: data.excerpt || content.substring(0, 160) + '...',
       content,
       readingTime: readTime.text,

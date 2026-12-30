@@ -28,6 +28,7 @@ Start your post with frontmatter (metadata) between `---` lines:
 ---
 title: "Your Blog Post Title"
 date: "2024-01-15"
+updated: "2024-02-01" # optional, set only after a substantial edit
 excerpt: "A brief description of your post that appears in listings and meta tags"
 author: "Your Name"
 tags: ["tag1", "tag2", "tag3"]

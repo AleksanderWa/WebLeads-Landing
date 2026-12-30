@@ -14,6 +14,11 @@ const nextConfig = {
   async redirects() {
     return [
       {
+        source: '/blog/contractor-leads',
+        destination: '/blog/contractor-email-list',
+        permanent: true,
+      },
+      {
         source: '/alternatives/apollo-alternative',
         destination: '/blog/apollo-alternatives-local-lead-generation',
         permanent: true,
