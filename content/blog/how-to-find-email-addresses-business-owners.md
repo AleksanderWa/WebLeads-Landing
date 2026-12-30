@@ -248,7 +248,7 @@ For one-off outreach to a handful of high-value accounts, manual website crawlin
 
 | Method | Works for local SMBs | Scalable | Free option | Verified emails | Discovery included |
 |--------|---------------------|----------|-------------|-----------------|-------------------|
-| Google Maps tools (WebLeads) | Yes | Yes | Yes (limited) | Yes | Yes |
+| Google Maps tools (WebLeads) | Yes | Yes | No ({{trial.days}}-day trial, {{trialFee.starter}}) | Yes | Yes |
 | LinkedIn + guessing | Rarely | No | Yes | With extra tool | No |
 | Hunter.io | Rarely | Yes | Yes (limited) | Yes | No |
 | Manual website crawling | Yes | No | Yes | No | No |
