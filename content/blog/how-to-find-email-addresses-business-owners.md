@@ -236,7 +236,7 @@ If the record is redacted, you will see a privacy proxy address. That will not h
 | 5 to 10 high-value targets, want thorough research | Method 4: Manual website crawling |
 | Nothing else worked, small business with an old domain | Method 5: WHOIS lookup |
 
-For most people doing local outreach at volume, Method 1 (Google Maps scraping) is the most practical option. Methods 2 through 5 either do not scale or do not work well for local small businesses that are not indexed in professional databases. If you are still working out [where to find leads](/blog/best-sales-prospecting-tools), start with that comparison.
+For most people doing local outreach at volume, Method 1 (Google Maps scraping) is the most practical option. Methods 2 through 5 either do not scale or do not work well for local small businesses that are not indexed in professional databases. Still deciding [where to find leads](/blog/best-sales-prospecting-tools)? Compare the main sources and tools before you pick a method.
 
 For larger B2B companies where you already know your targets, Hunter.io combined with LinkedIn research covers most cases.
 
