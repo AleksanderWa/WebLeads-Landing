@@ -56,7 +56,7 @@ Here's how a few common niches map to Maps searches and the coverage conversatio
 
 Why these types? Coverage is often required (workers' comp, commercial auto, liquor liability), and the owner usually makes the call personally. There's no procurement team between you and the decision.
 
-Pick the row you already know. If you've placed a few contractor accounts, start there. Owners can tell within one question whether you understand their work. If contractors are your lane, our page on [contractor leads](/contractor-leads) goes deeper on building trade lists, and the [roofing lead generation guide](/blog/roofing-lead-generation) covers that niche specifically.
+Pick the row you already know. If you've placed a few contractor accounts, start there. Owners can tell within one question whether you understand their work. If contractors are your lane, our [contractor email list](/blog/contractor-email-list) guide goes deeper on building trade lists, and the [roofing lead generation guide](/blog/roofing-lead-generation) covers that niche specifically.
 
 For territory, start with one city or a cluster of suburbs you can actually work. Fifty businesses you call and visit teach you more than five hundred you never reach.
 

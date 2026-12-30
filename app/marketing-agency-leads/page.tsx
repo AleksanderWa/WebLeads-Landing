@@ -62,7 +62,7 @@ export default function MarketingAgencyLeadsPage() {
     "@context": "https://schema.org",
     "@type": "Product",
     "name": "WebLeads: Marketing Agency Lead Generation",
-    "description": "WebLeads finds local businesses on Google Maps and online directories with emails, phone numbers, and decision maker names. Built for marketing agencies doing cold outreach to local business clients.",
+    "description": "WebLeads finds local businesses on Google Maps with emails, phone numbers, and decision maker names. Built for marketing agencies doing cold outreach to local business clients.",
     "brand": {
       "@type": "Brand",
       "name": "WebLeads"
@@ -534,7 +534,7 @@ export default function MarketingAgencyLeadsPage() {
           },
           {
             question: "How is this different from buying a business contact list?",
-            answer: "Purchased lists are built from databases that decay over time. Businesses close, owners change, and emails go invalid. WebLeads pulls live data from Google Maps on every search, so you get current businesses with current contact info. Bounce rates on WebLeads lists are typically under 3%, compared to 15% to 20% for purchased lists."
+            answer: "Purchased lists are built from databases that decay over time. Businesses close, owners change, and emails go invalid. WebLeads pulls live data from Google Maps on every search, so you get current businesses with current contact info."
           },
           {
             question: "Can I filter prospects by location or industry?",

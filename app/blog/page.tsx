@@ -1,4 +1,4 @@
-import { getAllPosts } from '@/lib/blog'
+import { getAllPosts, getBylineDate } from '@/lib/blog'
 import { Header } from '@/components/header'
 import { Footer } from '@/components/footer'
 import Link from 'next/link'
@@ -39,73 +39,78 @@ export default async function BlogPage() {
           </div>
         ) : (
           <div className="grid gap-8 sm:grid-cols-2">
-            {posts.map((post) => (
-              <article
-                key={post.slug}
-                className="bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300 overflow-hidden border border-gray-200"
-              >
-                {post.image && (
-                  <div className="w-full h-64 sm:h-72 bg-gray-100 flex items-center justify-center">
-                    <img
-                      src={post.image}
-                      alt={post.title}
-                      className="w-full h-full object-contain"
-                    />
-                  </div>
-                )}
-                <div className="p-6">
-                  <div className="flex items-center text-sm text-gray-500 mb-3">
-                    <time dateTime={post.date}>
-                      {new Date(post.date).toLocaleDateString('en-US', {
-                        year: 'numeric',
-                        month: 'long',
-                        day: 'numeric'
-                      })}
-                    </time>
-                    <span className="mx-2">•</span>
-                    <span>{post.readingTime}</span>
-                  </div>
-                  
-                  <h2 className="text-xl font-bold text-gray-900 mb-3 line-clamp-2">
-                    <Link 
-                      href={`/blog/${post.slug}`}
-                      className="hover:text-blue-600 transition-colors"
-                    >
-                      {post.title}
-                    </Link>
-                  </h2>
-                  
-                  <p className="text-gray-600 mb-4 line-clamp-3">
-                    {post.excerpt}
-                  </p>
+            {posts.map((post) => {
+              const bylineDate = getBylineDate(post)
 
-                  {post.tags && post.tags.length > 0 && (
-                    <div className="flex flex-wrap gap-2 mb-4">
-                      {post.tags.slice(0, 6).map((tag) => (
-                        <span
-                          key={tag}
-                          className="px-2 py-1 bg-blue-100 text-blue-600 text-xs rounded-full"
-                        >
-                          {tag}
-                        </span>
-                      ))}
+              return (
+                <article
+                  key={post.slug}
+                  className="bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300 overflow-hidden border border-gray-200"
+                >
+                  {post.image && (
+                    <div className="w-full h-64 sm:h-72 bg-gray-100 flex items-center justify-center">
+                      <img
+                        src={post.image}
+                        alt={post.title}
+                        className="w-full h-full object-contain"
+                      />
                     </div>
                   )}
+                  <div className="p-6">
+                    <div className="flex items-center text-sm text-gray-500 mb-3">
+                      <time dateTime={bylineDate.value}>
+                        {bylineDate.prefix}
+                        {new Date(bylineDate.value).toLocaleDateString('en-US', {
+                          year: 'numeric',
+                          month: 'long',
+                          day: 'numeric'
+                        })}
+                      </time>
+                      <span className="mx-2">•</span>
+                      <span>{post.readingTime}</span>
+                    </div>
+                  
+                    <h2 className="text-xl font-bold text-gray-900 mb-3 line-clamp-2">
+                      <Link 
+                        href={`/blog/${post.slug}`}
+                        className="hover:text-blue-600 transition-colors"
+                      >
+                        {post.title}
+                      </Link>
+                    </h2>
+                  
+                    <p className="text-gray-600 mb-4 line-clamp-3">
+                      {post.excerpt}
+                    </p>
 
-                  <div className="flex items-center justify-between">
-                    <span className="text-sm text-gray-500">
-                      By {post.author}
-                    </span>
-                    <Link
-                      href={`/blog/${post.slug}`}
-                      className="text-blue-600 hover:text-blue-800 font-medium text-sm transition-colors"
-                    >
-                      Read more →
-                    </Link>
+                    {post.tags && post.tags.length > 0 && (
+                      <div className="flex flex-wrap gap-2 mb-4">
+                        {post.tags.slice(0, 6).map((tag) => (
+                          <span
+                            key={tag}
+                            className="px-2 py-1 bg-blue-100 text-blue-600 text-xs rounded-full"
+                          >
+                            {tag}
+                          </span>
+                        ))}
+                      </div>
+                    )}
+
+                    <div className="flex items-center justify-between">
+                      <span className="text-sm text-gray-500">
+                        By {post.author}
+                      </span>
+                      <Link
+                        href={`/blog/${post.slug}`}
+                        className="text-blue-600 hover:text-blue-800 font-medium text-sm transition-colors"
+                      >
+                        Read more →
+                      </Link>
+                    </div>
                   </div>
-                </div>
-              </article>
-            ))}
+                </article>
+              )
+            })}
           </div>
         )}
       </main>

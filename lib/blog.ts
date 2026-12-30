@@ -14,6 +14,7 @@ export interface BlogPost {
   slug: string
   title: string
   date: string
+  updated?: string
   excerpt: string
   content: string
   readingTime: string
@@ -27,6 +28,17 @@ export interface BlogPost {
   ctaButtonText?: string
   ctaButtonUrl?: string
   faq?: { question: string; answer: string }[]
+}
+
+export function getModifiedDate({ date, updated }: Pick<BlogPost, 'date' | 'updated'>): string {
+  return updated && !Number.isNaN(Date.parse(updated)) ? updated : date
+}
+
+export function getBylineDate(post: Pick<BlogPost, 'date' | 'updated'>): { prefix: string; value: string } {
+  const modified = getModifiedDate(post)
+  return Date.parse(modified) > Date.parse(post.date)
+    ? { prefix: 'Updated ', value: modified }
+    : { prefix: '', value: post.date }
 }
 
 export function getAllPosts(): BlogPost[] {
@@ -48,6 +60,7 @@ export function getAllPosts(): BlogPost[] {
         slug,
         title: data.title || slug,
         date: data.date || new Date().toISOString(),
+        updated: data.updated,
         excerpt: data.excerpt || content.substring(0, 160) + '...',
         content,
         readingTime: readTime.text,
@@ -79,6 +92,7 @@ export function getPostBySlug(slug: string): BlogPost | null {
       slug,
       title: data.title || slug,
       date: data.date || new Date().toISOString(),
+      updated: data.updated,
       excerpt: data.excerpt || content.substring(0, 160) + '...',
       content,
       readingTime: readTime.text,

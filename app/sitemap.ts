@@ -1,5 +1,5 @@
 import { MetadataRoute } from 'next'
-import { getAllPosts } from '@/lib/blog'
+import { getAllPosts, getModifiedDate } from '@/lib/blog'
 import { getAlternativeSlugs } from '@/lib/alternatives'
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -15,7 +15,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     ...posts.map((post) => ({
       url: `${baseUrl}/blog/${post.slug}`,
-      lastModified: new Date(post.date),
+      lastModified: new Date(getModifiedDate(post)),
       changeFrequency: 'monthly' as const,
       priority: 0.6,
     })),

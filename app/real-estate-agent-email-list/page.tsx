@@ -62,7 +62,7 @@ export default function RealEstateAgentEmailListPage() {
     "@context": "https://schema.org",
     "@type": "Product",
     "name": "WebLeads: Real Estate Agent Email List",
-    "description": "WebLeads finds real estate agents and brokers with emails and decision maker information from Google Maps and online directories. Real time data, not a stale database.",
+    "description": "WebLeads finds real estate agents and brokers with emails and decision maker information from Google Maps. Real time data, not a stale database.",
     "brand": {
       "@type": "Brand",
       "name": "WebLeads"
@@ -85,7 +85,7 @@ export default function RealEstateAgentEmailListPage() {
         "name": "How do you find real estate agent email addresses?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "WebLeads searches Google Maps and online directories for real estate offices and brokerages in your target location. Each result includes the business profile. We then discover the office website, find likely email patterns for agents and brokers, and SMTP-verify each until we confirm a working email. You get direct emails, not guesses."
+          "text": "WebLeads searches Google Maps for real estate offices and brokerages in your target location. Each result includes the business profile. We then discover the office website, find likely email patterns for agents and brokers, and SMTP-verify each until we confirm a working email. You get direct emails, not guesses."
         }
       },
       {
@@ -117,7 +117,7 @@ export default function RealEstateAgentEmailListPage() {
         "name": "How fresh is the data?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "WebLeads searches Google Maps and online directories in real time on every search. Data is collected at search time, not from a database built months ago. Owner emails are SMTP-checked at unlock, so you get current contact information."
+          "text": "WebLeads searches Google Maps in real time on every search. Data is collected at search time, not from a database built months ago. Owner emails are SMTP-checked at unlock, so you get current contact information."
         }
       },
       {
@@ -251,7 +251,7 @@ export default function RealEstateAgentEmailListPage() {
                 WebLeads finds agents on demand.
               </h2>
               <p className="text-base sm:text-lg text-white/80 mb-6 leading-relaxed">
-                Search for agents and brokers in any city. WebLeads pulls fresh data from Google Maps and online directories in real time, then enriches each result with decision maker names, roles, and professional emails.
+                Search for agents and brokers in any city. WebLeads pulls fresh data from Google Maps in real time, then enriches each result with decision maker names, roles, and professional emails.
               </p>
               <Button
                 size="lg"
@@ -353,7 +353,7 @@ export default function RealEstateAgentEmailListPage() {
           {
             number: 1,
             title: "Search agents by city",
-            description: "Type your target city and search for real estate offices, brokerages, or agents. WebLeads searches Google Maps and online directories in real time.",
+            description: "Type your target city and search for real estate offices, brokerages, or agents. WebLeads searches Google Maps in real time.",
             icon: <Search className="h-6 w-6" />
           },
           {
@@ -469,7 +469,7 @@ export default function RealEstateAgentEmailListPage() {
               },
               {
                 icon: <Search className="h-8 w-8" />,
-                title: "Google Maps and Online Directories",
+                title: "Live Google Maps Data",
                 description: "WebLeads pulls fresh data from Google Maps on every search, not a cached database."
               },
               {
@@ -508,7 +508,7 @@ export default function RealEstateAgentEmailListPage() {
         faqs={[
           {
             question: "How do you find real estate agent email addresses?",
-            answer: "WebLeads searches Google Maps and online directories for real estate offices and brokerages in your target location. Each result includes the business profile. We then discover the office website, find likely email patterns for agents and brokers, and SMTP-verify each until we confirm a working email. You get direct emails, not guesses."
+            answer: "WebLeads searches Google Maps for real estate offices and brokerages in your target location. Each result includes the business profile. We then discover the office website, find likely email patterns for agents and brokers, and SMTP-verify each until we confirm a working email. You get direct emails, not guesses."
           },
           {
             question: "Is it legal to use a real estate agent email list for cold outreach?",
@@ -524,7 +524,7 @@ export default function RealEstateAgentEmailListPage() {
           },
           {
             question: "How fresh is the data?",
-            answer: "WebLeads searches Google Maps and online directories in real time on every search. Data is collected at search time, not from a database built months ago. Owner emails are SMTP-checked at unlock, so you get current contact information."
+            answer: "WebLeads searches Google Maps in real time on every search. Data is collected at search time, not from a database built months ago. Owner emails are SMTP-checked at unlock, so you get current contact information."
           },
           {
             question: "Can I filter agents by market, specialization, or activity level?",

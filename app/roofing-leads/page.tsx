@@ -243,7 +243,7 @@ export default function RoofingLeadsPage() {
         cases={[
           { icon: <DollarSign className="h-8 w-8" />, title: "Roofing Material Suppliers", description: "Reach roofing contractors with pricing on shingles, underlayment, and roofing equipment. Build wholesale partnerships.", benefits: ["Direct owner contact data", "Geographic targeting", "Email campaigns for partnerships"] },
           { icon: <Shield className="h-8 w-8" />, title: "Insurance Companies", description: "Connect with roofing contractors for preferred vendor networks and storm restoration partnerships.", benefits: ["Contractor contact details", "Phone numbers for cold calling", "decision maker emails"] },
-          { icon: <Building2 className="h-8 w-8" />, title: "Software and Tools Providers", description: "Reach roofing companies with estimating, project management, or CRM software solutions.", benefits: ["Filter by company size", "Export to email lists", "LinkedIn profile data"] },
+          { icon: <Building2 className="h-8 w-8" />, title: "Software and Tools Providers", description: "Reach roofing companies with estimating, project management, or CRM software solutions.", benefits: ["Filter by company size", "Export to email lists", "LinkedIn links where available"] },
           { icon: <TrendingUp className="h-8 w-8" />, title: "Financing Providers", description: "Offer contractor financing for roofing materials and equipment. Target high-volume roofing shops.", benefits: ["Owner contact info", "Company size indicators", "Multi-channel outreach options"] },
           { icon: <Users className="h-8 w-8" />, title: "B2B Service Providers", description: "Offer accounting, legal, HR, or consulting services to roofing contractors looking to scale.", benefits: ["Decision maker targeting", "Quality filtering by ratings", "Bulk email exports"] },
           { icon: <Search className="h-8 w-8" />, title: "Marketing Agencies", description: "Build roofing contractor client lists for digital marketing and web design outreach.", benefits: ["Any city and niche", "Fresh data each search", "Owner emails"] },
@@ -259,7 +259,7 @@ export default function RoofingLeadsPage() {
           { question: "Can I target roofing contractors by location?", answer: "Yes. Search by city, state, ZIP code, or neighborhood. For example: 'roofing contractors in Houston' or 'roofers in 77001'. Filter results by Google rating and website availability, and sort by review count after export, to focus on quality contractors." },
           { question: "What data do I get for each roofing contractor?", answer: "Each lead includes: owner/manager name, business phone number, email address, office address, company name, website URL, Google rating, review count, and decision-maker emails you can unlock." },
           { question: MONTHLY_EMAILS_QUESTION, answer: MONTHLY_EMAILS_ANSWER },
-          { question: "How is this different from buying a roofing lead list?", answer: "Purchased lists are built from databases that decay over time. WebLeads pulls live data from Google Maps on every search, so you get current businesses with current contact info. Bounce rates on WebLeads lists are typically under 3%, compared to 15-20% for purchased lists." },
+          { question: "How is this different from buying a roofing lead list?", answer: "Purchased lists are built from databases that decay over time. WebLeads pulls live data from Google Maps on every search, so you get current businesses with current contact info." },
           { question: "Can I export roofing leads to my CRM?", answer: "Yes. Export is included in all plans. Download as CSV and import into Salesforce, HubSpot, Pipedrive, or any system that accepts CSV files." },
           ...pricingLinkedFaqs,
         ]}
@@ -304,7 +304,7 @@ export default function RoofingLeadsPage() {
         <div className="container mx-auto px-4 text-center space-y-3">
           <p className="text-gray-600 text-sm">
             Also useful:{" "}
-            <Link href="/blog/contractor-leads" className="text-brand-primary underline hover:text-brand-primary/80">Contractor leads</Link>
+            <Link href="/blog/contractor-email-list" className="text-brand-primary underline hover:text-brand-primary/80">Contractor email list</Link>
             {" · "}
             <Link href="/google-maps-scraper" className="text-brand-primary underline hover:text-brand-primary/80">Google Maps scraper</Link>
             {" · "}
