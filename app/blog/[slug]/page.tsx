@@ -1,4 +1,4 @@
-import { getPostBySlug, getAllPosts } from '@/lib/blog'
+import { getModifiedDate, getPostBySlug, getAllPosts } from '@/lib/blog'
 import { Header } from '@/components/header'
 import { Footer } from '@/components/footer'
 import { CTABox } from '@/components/blog-cta-box'
@@ -167,7 +167,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
       }
     },
     "datePublished": post.date,
-    "dateModified": post.updated || post.date,
+    "dateModified": getModifiedDate(post),
     "mainEntityOfPage": {
       "@type": "WebPage",
       "@id": `${baseUrl}/blog/${slug}`

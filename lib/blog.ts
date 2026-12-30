@@ -30,6 +30,10 @@ export interface BlogPost {
   faq?: { question: string; answer: string }[]
 }
 
+export function getModifiedDate({ date, updated }: Pick<BlogPost, 'date' | 'updated'>): string {
+  return updated && !Number.isNaN(Date.parse(updated)) ? updated : date
+}
+
 export function getAllPosts(): BlogPost[] {
   if (!fs.existsSync(postsDirectory)) {
     return []
