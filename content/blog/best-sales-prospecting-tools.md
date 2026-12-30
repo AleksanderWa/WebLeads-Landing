@@ -337,7 +337,7 @@ Apollo has its own sequences. Try those first, because you may not need Lemlist.
 ## A simple prospecting process
 
 1. **Pick one type of buyer.** "HVAC companies in Phoenix" is easier to write for than "small businesses".
-2. **Build a small list.** Start with 50 to 100 prospects from one of the websites above.
+2. **Build a small list.** Start with 20 to 50 prospects from one of the websites above.
 3. **Verify the emails.** Remove the ones that fail before you send.
 4. **Write to one person.** Mention something specific about their business.
 5. **Follow up.** Send two or three short follow ups, then add a call if they fit well.

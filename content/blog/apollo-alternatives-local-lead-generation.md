@@ -191,7 +191,7 @@ Total cost: {{price.starter}}/mo for WebLeads Starter plus a sending tool. Smart
 | **Main job** | Broad B2B database with outreach | Finding local businesses by type and place | Raw Google Maps data | Local business search with outreach |
 | **Google Maps business data** | ✅ Check which plan | ✅ | ✅ | ✅ |
 | **Email sequences** | ✅ | ❌ Export to your sending tool | ❌ | ✅ |
-| **Email checks** | ✅ | ✅ SMTP-checked at unlock | ✅ Paid separately | ⚠️ Requires setup |
+| **Email checks** | ✅ | ✅ SMTP-checked at unlock | ✅ Paid separately | ⚠️ See its site |
 | **Decision maker roles** | ✅ | ✅ Where available | ⚠️ Check the add-on | ❌ |
 | **Free option** | Free plan, 75 credits/mo | {{trial.days}}-day trial, {{trialFee.starter}} on Starter | First 500 businesses, every 30 days | 7-day trial |
 | **Starting price** | $65/seat/mo | {{price.starter}}/mo | $3 per 1,000 after the free 500 | $24.99/mo (promotional) |

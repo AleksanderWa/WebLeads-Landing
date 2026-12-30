@@ -37,7 +37,7 @@ This guide covers 7 tools in detail: how each one actually works, what it costs,
 
 ### 1. WebLeads: Best for Local Business Prospecting
 
-**Starting price:** {{priceFromYearly.starter}} (Starter)
+**Starting price:** {{price.starter}}/mo (Starter)
 
 **Data freshness:** Live on every search. WebLeads queries Google Maps in real time, so you see the listings as they are when you search.
 
@@ -301,7 +301,7 @@ Its main strength is account detail. You can see who reports to whom, which acco
 | Contact database | Google Maps (live) | B2B contacts + Google Maps data | Emails by domain | People and company profiles | LinkedIn members | Via providers | B2B people and companies |
 | Data freshness | Collected when you search | Stored, ask about updates | Stored, ask about updates | Stored, ask about updates | Self-reported by members | Varies by source | Stored, ask about updates |
 | Email finding | Yes (SMTP verified) | Yes | Yes | Yes | No | Yes (waterfall) | Yes |
-| Phone numbers | Yes | Limited | No | See its site | No | Via providers | Extensive |
+| Phone numbers | Yes | 8 credits each | No | See its site | No | Via providers | Extensive |
 | Outreach sequences | No | Built-in | Yes | See its site | InMail only | See its site | Ask on the sales call |
 | Company intelligence | Basic | Basic | No | See its site | Good | Advanced | Advanced |
 | Intent data | No | Yes | No | See its site | Partial | Yes (via providers) | Yes |
@@ -317,7 +317,7 @@ Its main strength is account detail. You can see who reports to whom, which acco
 
 | Agency size | Recommended stack | Monthly cost | What you get |
 |---|---|---|---|
-| Solo / freelancer | WebLeads Starter | {{price.starter}} | Local leads with verified emails |
+| Solo / freelancer | WebLeads Starter | {{price.starter}} | Local leads with decision maker contacts where available |
 | Small agency (2-5 people, local clients) | WebLeads Growth | {{price.growth}} | Fresh local leads, higher volume |
 | Small agency (2-5 people, B2B focus) | Apollo Basic | $65 per user | Contact database + sequences |
 | Mid-size agency (6-20 people) | Apollo Pro + Hunter Growth | $99 per user + €149 | Scale + supplemental email finding |
@@ -332,9 +332,9 @@ Its main strength is account detail. You can see who reports to whom, which acco
 
 | Tool | Role | Cost |
 |---|---|---|
-| WebLeads Starter or Growth | Find local businesses with live, verified contacts | {{price.starter}}-{{price.growth}}/mo |
+| WebLeads Starter or Growth | Find local businesses and decision maker contacts where available | {{price.starter}}-{{price.growth}}/mo |
 | Email platform (Smartlead Base or Lemlist Email) | Send campaigns | $39-$69/mo |
-| **Total** | | **{{price.starter}} + $39 to {{price.growth}} + $69 per month** |
+| **Total** | | **$78 to $168/mo** |
 
 The right setup if your clients are in home services, restaurants, retail, or any geography-based vertical. WebLeads finds the businesses, and your email platform sends the campaign. If you'd rather keep both in one tool, compare it with Apollo, which offers Google Maps business data and sequences.
 
@@ -432,7 +432,7 @@ Very. Sending unverified emails can cause bounces, which hurts your domain's rep
 
 ## The Bottom Line
 
-For agencies prospecting local service businesses, start with WebLeads at {{priceFromYearly.starter}}. It searches by business type and location, and collects listings when you search. If you also want email sequences in the same tool, test Apollo's Google Maps data too.
+For agencies prospecting local service businesses, start with WebLeads at {{price.starter}}/mo. It searches by business type and location, and collects listings when you search. If you also want email sequences in the same tool, test Apollo's Google Maps data too.
 
 For agencies in B2B, the practical starting point is Apollo at $65 per user a month, or $49 on annual billing. You get data and sequences in one place, and you can pay monthly.
 

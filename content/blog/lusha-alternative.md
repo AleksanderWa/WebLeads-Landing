@@ -28,9 +28,9 @@ This guide compares Lusha with 7 real alternatives. We make WebLeads, one of the
 | **WebLeads**    | {{price.starter}}/mo         | Google Maps (fresh) + enrichment | Yes, owner emails checked at unlock | Built-in           | Local SMB cold outreach    |
 | **Apollo**      | $65/user/mo    | B2B database + Google Maps data | Yes                  | Built-in           | B2B teams                  |
 | **Hunter.io**   | €49/mo         | Domain search DB                | No                   | Built-in           | Domain-based email finding |
-| **RocketReach** | See its site   | LinkedIn + web DB               | Limited              | See its site       | B2B contact lookup         |
+| **RocketReach** | See its site   | LinkedIn + web DB               | Lookup by name       | See its site       | B2B contact lookup         |
 | **Snov.io**     | $49/mo         | Domain search                   | No                   | Built-in           | Budget B2B email finding   |
-| **LeadSwift**   | $24.99/mo (promotional) | Google Maps + other sources              | Names only, no roles | Third-party        | Broad local data sources   |
+| **LeadSwift**   | $24.99/mo (promotional) | Google Maps + other sources              | Names only, no roles | See its site       | Broad local data sources   |
 | **ZoomInfo**    | From $3,000/yr | Enterprise B2B DB               | Yes                  | Built-in           | Enterprise sales teams     |
 
 
@@ -298,7 +298,6 @@ LeadSwift showed these prices next to a "50% OFF" banner, with higher prices cro
 ### Weaknesses
 
 - ❌ No decision maker roles. First and last name only.
-- ❌ Email verification not included in base plan
 
 ### Who Should Use LeadSwift
 
@@ -370,7 +369,7 @@ ZoomInfo's pricing page says Starter packages start at $3,000 per year. Other pa
 | Lusha       | ⚠️ Contact details for people and companies you look up |
 | Apollo      | ✅ B2B contacts, plus Google Maps business data                            |
 | ZoomInfo    | ⚠️ Enterprise B2B only                                                    |
-| LeadSwift   | ⚠️ Names only, no roles or verified emails                                |
+| LeadSwift   | ⚠️ Names only, no roles                                |
 | RocketReach | ⚠️ Lookup for people and companies you can name                            |
 | Hunter.io   | ❌ Emails only, no names or roles                                          |
 | Snov.io     | ❌ Not included                                                            |
@@ -387,7 +386,7 @@ ZoomInfo's pricing page says Starter packages start at $3,000 per year. Other pa
 | Apollo      | ✅ Built-in              |
 | ZoomInfo    | ✅ Built-in              |
 | Lusha       | ⚠️ See its site |
-| LeadSwift   | ⚠️ Third-party required |
+| LeadSwift   | ⚠️ See its site |
 
 
 ### Pricing Model
@@ -495,9 +494,8 @@ Say you run a web design business and want to find 200 marketing agencies in Sea
 - Search "marketing agency in Seattle"
 - Get names and some contact data
 - First and last name only, no owner roles
-- Need to verify emails separately
 
-For local business discovery, WebLeads combines a search by location with decision makers' names and emails in one tool.
+For local business discovery, WebLeads combines a search by location with decision makers' names and emails, where available, in one tool.
 
 ---
 
@@ -511,45 +509,45 @@ Lusha paid plans start at $49.90 per month. These are the options above with a f
 - **LeadSwift:** a 7-day trial, then paid plans from $24.99 per month at its promotional price.
 - **WebLeads:** no free plan. Starter is {{price.starter}}/mo, and the {{trial.days}}-day Starter trial costs {{trialFee.starter}}.
 
-Free plans enrich contacts you already have. If you do not have a list yet, check that the free plan or trial you pick can search by business type and place.
+If you do not have a list yet, check that the free plan or trial you pick can search by business type and place.
 
 ---
 
-## FAQ: Lusha Alternatives
+## FAQ
 
-**Q: What is the main difference between Lusha and WebLeads?**
+**What is the main difference between Lusha and WebLeads?**
 
 Lusha is mainly for B2B contacts, and works best when you know the company or person you want. WebLeads is a discovery tool. You search by business type and location, and it finds the businesses plus decision maker contacts where available. Different workflows for different problems.
 
-**Q: Does Lusha work for finding local business owners?**
+**Does Lusha work for finding local business owners?**
 
 We haven't tested its coverage of plumbers, contractors or salons. Try 20 local companies you know on the free plan first. If you need to find the businesses as well, a Google Maps based tool fits that job.
 
-**Q: Which tool is cheapest for cold outreach to local businesses?**
+**Which tool is cheapest for cold outreach to local businesses?**
 
 WebLeads starts at {{price.starter}} per month and includes up to {{limit.starter.resultsPerSearch}} results per search, up to {{limit.starter.decisionMakerUnlocksPerMonth}} decision-maker emails, and {{limit.starter.emailVerificationsPerMonth}} email verifications a month. Lusha starts at $49.90 for 400 credits. The two allowances measure different things, so compare them on the number of contacts you need each month.
 
-**Q: Can I use Lusha and WebLeads together?**
+**Can I use Lusha and WebLeads together?**
 
 Yes. Lusha works well for enriching known LinkedIn contacts in enterprise B2B. WebLeads handles local business discovery. They solve different problems and complement each other if your prospecting covers both use cases. If you are comparing B2B contact databases, our guide to [Seamless.ai alternatives](/blog/seamless-ai-alternative) covers more of them.
 
-**Q: Does WebLeads work outside the US?**
+**Does WebLeads work outside the US?**
 
 Yes. WebLeads uses Google Maps and works in any country where those sources have business coverage. Most countries with active listings are covered. Coverage is strongest where Maps is most complete and varies by region.
 
-**Q: Which tool has the most accurate email data for local businesses?**
+**Which tool has the most accurate email data for local businesses?**
 
 We haven't tested these tools side by side, so we can't name one. WebLeads SMTP checks owner and decision maker emails when you unlock them, gives every other email an automatic confidence score, and lets you verify any address before you send. Hunter.io and Snov.io also do SMTP verification but require you to supply the domain first.
 
-**Q: How does WebLeads find decision maker emails?**
+**How does WebLeads find decision maker emails?**
 
 WebLeads finds the business website from each Google Maps listing, works out likely email patterns for the decision maker, and checks them with the mail server. A business without a website can't be checked this way.
 
-**Q: Can WebLeads replace Lusha entirely?**
+**Can WebLeads replace Lusha entirely?**
 
 For local business prospecting, yes. WebLeads does discovery and enrichment in one step. If you also need to enrich known LinkedIn contacts at an enterprise level, Lusha still has a role. The tools serve different workflows.
 
-**Q: What happens when a business has no website?**
+**What happens when a business has no website?**
 
 Basic business data (name, address, phone and listing info from Google Maps) is still returned. Decision-maker emails need a website domain. We can't find them for businesses with no website.
 
