@@ -1,4 +1,4 @@
-import { getModifiedDate, getPostBySlug, getAllPosts } from '@/lib/blog'
+import { getBylineDate, getModifiedDate, getPostBySlug, getAllPosts } from '@/lib/blog'
 import { Header } from '@/components/header'
 import { Footer } from '@/components/footer'
 import { CTABox } from '@/components/blog-cta-box'
@@ -194,6 +194,8 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
   const shouldRenderEndCta =
     !post.content.includes('variant="end"') && !post.content.includes("variant='end'")
 
+  const bylineDate = getBylineDate(post)
+
   return (
     <>
       {/* Article Schema */}
@@ -244,8 +246,9 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
               <div className="flex flex-wrap items-center text-gray-600 text-sm mb-6">
                 <span>By {post.author}</span>
                 <span className="mx-2">•</span>
-                <time dateTime={post.date}>
-                  {new Date(post.date).toLocaleDateString('en-US', {
+                <time dateTime={bylineDate.value}>
+                  {bylineDate.prefix}
+                  {new Date(bylineDate.value).toLocaleDateString('en-US', {
                     year: 'numeric',
                     month: 'long',
                     day: 'numeric'

@@ -34,6 +34,13 @@ export function getModifiedDate({ date, updated }: Pick<BlogPost, 'date' | 'upda
   return updated && !Number.isNaN(Date.parse(updated)) ? updated : date
 }
 
+export function getBylineDate(post: Pick<BlogPost, 'date' | 'updated'>): { prefix: string; value: string } {
+  const modified = getModifiedDate(post)
+  return Date.parse(modified) > Date.parse(post.date)
+    ? { prefix: 'Updated ', value: modified }
+    : { prefix: '', value: post.date }
+}
+
 export function getAllPosts(): BlogPost[] {
   if (!fs.existsSync(postsDirectory)) {
     return []
