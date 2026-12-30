@@ -26,7 +26,7 @@ This guide covers 7 tools in detail: how each one actually works, what it costs,
 | You prospect local service businesses | WebLeads | {{price.starter}}/mo |
 | Small agency, outbound email focus | Apollo | $65/user/mo |
 | Need emails from specific company domains | Hunter.io | €49/mo |
-| Targeting C-suite at named accounts | RocketReach | See its site |
+| Targeting C-suite at named accounts | RocketReach | $39/mo |
 | Account-based selling via LinkedIn | LinkedIn Sales Navigator | $119.99/licence/mo |
 | Complex outbound with enrichment workflows | Clay | Free plan, then $50/mo |
 | Enterprise agency, 50+ seats | ZoomInfo | From $3,000/year |
@@ -164,20 +164,28 @@ RocketReach focuses on finding contact info for specific people, not bulk compan
 
 Where RocketReach earns its place is targeting named people, such as directors at specific companies. If that is not quite your use case, [compare RocketReach alternatives](/blog/rocketreach-alternative) before you pay.
 
-**Pricing:** see the current plans on [RocketReach's pricing page](https://rocketreach.co/pricing).
+**Pricing tiers (one seat, monthly billing, checked December 2026):**
+
+| Plan | Price | Lookups/mo | Includes |
+|---|---|---|---|
+| Essentials | $39/mo | 100 | Verified emails |
+| Pro | $79/mo | 250 | Emails, phone numbers, CRM integrations |
+| Ultimate | $169/mo | 1,000 | Emails, phone numbers, CRM integrations, intent data |
+
+See [RocketReach's pricing page](https://rocketreach.co/pricing) for the full plan details.
 
 **What it's good at:**
 
 - People search by name, title, company, or industry
-- CSV export for bulk outreach
+- Exports for outreach: 100 a month on Essentials, 250 on Pro and 1,000 on Ultimate
 
 **Where it falls short:**
 
-- We could not confirm its current plans, so check its pricing page before you compare
+- Essentials doesn't list phone numbers, so you need Pro at $79/mo if you want to call
 
 **Who should use it:** Agencies doing targeted, personalised outreach to named individuals. PR agencies or anyone going after director-level contacts at specific companies.
 
-**Who should skip it:** Agencies building large lists (500+ contacts/month).
+**Who should skip it:** Agencies building lists of more than 1,000 contacts a month. That is the Ultimate plan's allowance for one seat.
 
 ---
 
@@ -301,11 +309,11 @@ Its main strength is account detail. You can see who reports to whom, which acco
 | Contact database | Google Maps (live) | B2B contacts + Google Maps data | Emails by domain | People and company profiles | LinkedIn members | Via providers | B2B people and companies |
 | Data freshness | Collected when you search | Stored, ask about updates | Stored, ask about updates | Stored, ask about updates | Self-reported by members | Varies by source | Stored, ask about updates |
 | Email finding | Yes (SMTP verified) | Yes | Yes | Yes | No | Yes (waterfall) | Yes |
-| Phone numbers | Yes | 8 credits each | No | See its site | No | Via providers | Extensive |
-| Outreach sequences | No | Built-in | Yes | See its site | InMail only | See its site | Ask on the sales call |
-| Company intelligence | Basic | Basic | No | See its site | Good | Advanced | Advanced |
-| Intent data | No | Yes | No | See its site | Partial | Yes (via providers) | Yes |
-| CRM integration | CSV export | HubSpot, SF | HubSpot, SF | See its site | HubSpot, SF | Zapier/API | HubSpot, SF |
+| Phone numbers | Yes | 8 credits each | No | Pro and up | No | Via providers | Extensive |
+| Outreach sequences | No | Built-in | Yes | Sends up to 500 emails/day (Essentials) | InMail only | See its site | Ask on the sales call |
+| Company intelligence | Basic | Basic | No | Technographics, news, org charts (Pro) | Good | Advanced | Advanced |
+| Intent data | No | Yes | No | Yes (Ultimate) | Partial | Yes (via providers) | Yes |
+| CRM integration | CSV export | HubSpot, SF | HubSpot, SF | HubSpot, SF (Pro and up) | HubSpot, SF | Zapier/API | HubSpot, SF |
 | Local business data | Its only focus | Yes, via Google Maps | No | See its site | No | See its site | Ask on the sales call |
 | Free plan | No ({{trial.days}}-day trial) | Yes | Yes | See its site | Free trial for some members | Yes | Free trial |
 | Contract required | No | No | No | See its site | No | No | Priced per year |

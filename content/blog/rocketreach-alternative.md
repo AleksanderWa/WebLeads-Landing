@@ -46,7 +46,19 @@ RocketReach is built for looking up people and companies you can name. That work
 - **You don't have names yet.** If your target is "dentists in Tampa", you need to find the businesses before you can look anyone up.
 - **You sell to local businesses.** The owner of a two van plumbing company is often easier to find through a Google Maps listing than through a professional profile.
 
-If RocketReach is on your shortlist, check the current plans on [RocketReach's own pricing page](https://rocketreach.co/pricing) and compare them with the table above.
+## RocketReach pricing in 2027
+
+These are the prices for one seat on monthly billing, from [RocketReach's pricing page](https://rocketreach.co/pricing) in December 2026:
+
+| Plan | Price | Lookups and exports | Contact details |
+|---|---|---|---|
+| **Essentials** | $39/mo | 100 of each a month | Verified personal and professional emails |
+| **Pro** | $79/mo | 250 of each a month | Verified emails, mobile and direct phone numbers |
+| **Ultimate** | $169/mo | 1,000 of each a month | Emails and phone numbers |
+
+Essentials doesn't list phone numbers, so plan on Pro if you want to call people. Essentials lets you send up to 500 emails a day. Pro adds Salesforce and HubSpot integrations, and Ultimate adds intent data.
+
+The page labels annual billing "Save 50%". Check the annual price there before you choose a plan.
 
 ## The alternatives
 

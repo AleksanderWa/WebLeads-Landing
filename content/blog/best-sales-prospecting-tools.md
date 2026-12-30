@@ -72,7 +72,7 @@ Monthly billing, checked December 2026. Hunter and HubSpot showed prices in euro
 | Smartlead | Prospecting + automation | $39-$379/mo | Lead finding, email and calling in one platform |
 | Hunter | Email finder | Free plan; €49-€299/mo | Email lookup at known companies |
 | ZoomInfo | Enterprise database | From $3,000 per year | Larger sales teams |
-| RocketReach | Contact lookup | See its [pricing page](https://rocketreach.co/pricing) | Looking up people you can name |
+| RocketReach | Contact lookup | $39-$169/mo | Looking up people you can name |
 | Lemlist | Email automation | $69/mo, or $109 per user/mo | Personalized cold email |
 | Mailshake | Email automation | $29-$99/mo | Simple email outreach |
 | Outreach | Enterprise automation | Not publicly listed | Large sales teams |
@@ -151,7 +151,7 @@ See also: [ZoomInfo alternatives](/alternatives/zoominfo-alternatives)
 ---
 
 #### RocketReach
-**Pricing:** See the plans on [RocketReach's pricing page](https://rocketreach.co/pricing).  
+**Pricing:** Essentials $39/mo, Pro $79/mo, Ultimate $169/mo, for one seat. See [RocketReach's pricing page](https://rocketreach.co/pricing).  
 **Best for:** Looking up people and companies you can name
 
 [RocketReach](https://rocketreach.co) is a contact lookup tool. It fits when you know who you want to reach, such as the operations director at a certain company, and need a way to contact them.

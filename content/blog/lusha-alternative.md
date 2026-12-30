@@ -28,7 +28,7 @@ This guide compares Lusha with 7 real alternatives. We make WebLeads, one of the
 | **WebLeads**    | {{price.starter}}/mo         | Google Maps (fresh) + enrichment | Yes, owner emails checked at unlock | Built-in           | Local SMB cold outreach    |
 | **Apollo**      | $65/user/mo    | B2B database + Google Maps data | Yes                  | Built-in           | B2B teams                  |
 | **Hunter.io**   | €49/mo         | Domain search DB                | No                   | Built-in           | Domain-based email finding |
-| **RocketReach** | See its site   | LinkedIn + web DB               | Lookup by name       | See its site       | B2B contact lookup         |
+| **RocketReach** | $39/mo         | LinkedIn + web DB               | Lookup by name       | Verified emails    | B2B contact lookup         |
 | **Snov.io**     | $49/mo         | Domain search                   | No                   | Built-in           | Budget B2B email finding   |
 | **LeadSwift**   | $24.99/mo (promotional) | Google Maps + other sources              | Names only, no roles | See its site       | Broad local data sources   |
 | **ZoomInfo**    | From $3,000/yr | Enterprise B2B DB               | Yes                  | Built-in           | Enterprise sales teams     |
@@ -192,15 +192,21 @@ Hunter is the domain email finder. Give it a company domain, and it lists the em
 
 RocketReach indexes LinkedIn profiles and professional databases. If you have a company name and need to find a specific employee, it can find that contact. If you are still weighing it against other tools, see our list of [RocketReach alternatives](/blog/rocketreach-alternative).
 
-### Pricing
+### Pricing (checked December 2026)
 
-See the current plans on [RocketReach's pricing page](https://rocketreach.co/pricing).
+| Plan | Price/mo | Lookups/mo | Phone numbers |
+| --- | --- | --- | --- |
+| Essentials | $39 | 100 | Not listed |
+| Pro | $79 | 250 | Yes |
+| Ultimate | $169 | 1,000 | Yes |
+
+These prices are for one seat on monthly billing. See [RocketReach's pricing page](https://rocketreach.co/pricing) for the full plan details.
 
 ### Key Features
 
 - → LinkedIn profile-based contact finding
 - → Company and people search
-- → CRM integrations
+- → Salesforce and HubSpot integrations on Pro and Ultimate
 
 ### Strengths
 
@@ -506,6 +512,7 @@ Lusha paid plans start at $49.90 per month. These are the options above with a f
 - **Apollo:** a free plan with 75 credits per month. Paid plans start at $65 per user on monthly billing, or $49 on annual billing.
 - **Hunter.io:** a free plan with 50 credits per month. Paid plans start at €49 per month.
 - **Snov.io:** a trial plan that renews monthly with 50 credits. Paid plans start at $49 per month.
+- **RocketReach:** Essentials is $39 per month for 100 lookups.
 - **LeadSwift:** a 7-day trial, then paid plans from $24.99 per month at its promotional price.
 - **WebLeads:** no free plan. Starter is {{price.starter}}/mo, and the {{trial.days}}-day Starter trial costs {{trialFee.starter}}.
 
