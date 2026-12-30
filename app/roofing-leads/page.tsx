@@ -259,7 +259,7 @@ export default function RoofingLeadsPage() {
           { question: "Can I target roofing contractors by location?", answer: "Yes. Search by city, state, ZIP code, or neighborhood. For example: 'roofing contractors in Houston' or 'roofers in 77001'. Filter results by Google rating and website availability, and sort by review count after export, to focus on quality contractors." },
           { question: "What data do I get for each roofing contractor?", answer: "Each lead includes: owner/manager name, business phone number, email address, office address, company name, website URL, Google rating, review count, and decision-maker emails you can unlock." },
           { question: MONTHLY_EMAILS_QUESTION, answer: MONTHLY_EMAILS_ANSWER },
-          { question: "How is this different from buying a roofing lead list?", answer: "Purchased lists are built from databases that decay over time. WebLeads pulls live data from Google Maps on every search, so you get current businesses with current contact info. Bounce rates on WebLeads lists are typically under 3%, compared to 15-20% for purchased lists." },
+          { question: "How is this different from buying a roofing lead list?", answer: "Purchased lists are built from databases that decay over time. WebLeads pulls live data from Google Maps on every search, so you get current businesses with current contact info." },
           { question: "Can I export roofing leads to my CRM?", answer: "Yes. Export is included in all plans. Download as CSV and import into Salesforce, HubSpot, Pipedrive, or any system that accepts CSV files." },
           ...pricingLinkedFaqs,
         ]}
