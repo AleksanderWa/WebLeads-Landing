@@ -105,56 +105,66 @@ export function SampleExport() {
             </div>
           </div>
 
-          <div className="relative">
-            <div className="overflow-auto max-h-[480px]">
-              <table className="w-full text-[12.5px]">
-                <thead className="sticky top-0 z-10">
-                  <tr className="bg-brand-secondary/[0.04] border-b border-black/[0.06]">
-                    <th className="text-[10.5px] font-bold uppercase tracking-wider text-brand-secondary/50 px-3 py-2.5 text-left">
-                      #
+          <div
+            className="overflow-auto max-h-[480px]"
+            tabIndex={0}
+            role="region"
+            aria-label="Example export table"
+          >
+            <table className="w-full text-[12.5px]">
+              <thead className="sticky top-0 z-10">
+                <tr className="bg-brand-secondary/[0.04] border-b border-black/[0.06]">
+                  <th className="text-[10.5px] font-bold uppercase tracking-wider text-brand-secondary/50 px-3 py-2.5 text-left">
+                    #
+                  </th>
+                  {COLS.map((c) => (
+                    <th
+                      key={c.k}
+                      className={`text-[10.5px] font-bold uppercase tracking-wider text-brand-secondary/50 px-3 py-2.5 text-left whitespace-nowrap ${c.w}`}
+                    >
+                      {c.k === "rating" ? (
+                        <>
+                          <span aria-hidden="true">{c.l}</span>
+                          <span className="sr-only">Rating</span>
+                        </>
+                      ) : (
+                        c.l
+                      )}
                     </th>
+                  ))}
+                </tr>
+              </thead>
+              <tbody>
+                {SAMPLE_ROWS.map((r, i) => (
+                  <tr key={i} className="border-b border-black/[0.04] hover:bg-brand-light/30 transition">
+                    <td className="px-3 py-2.5 text-brand-secondary/40 font-mono text-[11px]">
+                      {i + 1}
+                    </td>
                     {COLS.map((c) => (
-                      <th
+                      <td
                         key={c.k}
-                        className={`text-[10.5px] font-bold uppercase tracking-wider text-brand-secondary/50 px-3 py-2.5 text-left whitespace-nowrap ${c.w}`}
+                        className={`px-3 py-2.5 text-brand-secondary/85 ${
+                          c.mono ? "font-mono text-[11.5px]" : ""
+                        } whitespace-nowrap`}
                       >
-                        {c.l}
-                      </th>
+                        {c.k === "rating" ? (
+                          <span className="inline-flex items-center gap-1">
+                            <Star className="w-[11px] h-[11px] text-brand-accent fill-brand-accent" />
+                            {r[c.k]}
+                          </span>
+                        ) : c.k === "name" ? (
+                          <span className="font-semibold text-brand-secondary">{r[c.k]}</span>
+                        ) : c.k === "decisionMakers" ? (
+                          <span className="max-w-[280px] truncate block" title={r[c.k] as string}>{r[c.k]}</span>
+                        ) : (
+                          String(r[c.k])
+                        )}
+                      </td>
                     ))}
                   </tr>
-                </thead>
-                <tbody>
-                  {SAMPLE_ROWS.map((r, i) => (
-                    <tr key={i} className="border-b border-black/[0.04] hover:bg-brand-light/30 transition">
-                      <td className="px-3 py-2.5 text-brand-secondary/40 font-mono text-[11px]">
-                        {i + 1}
-                      </td>
-                      {COLS.map((c) => (
-                        <td
-                          key={c.k}
-                          className={`px-3 py-2.5 text-brand-secondary/85 ${
-                            c.mono ? "font-mono text-[11.5px]" : ""
-                          } whitespace-nowrap`}
-                        >
-                          {c.k === "rating" ? (
-                            <span className="inline-flex items-center gap-1">
-                              <Star className="w-[11px] h-[11px] text-brand-accent fill-brand-accent" />
-                              {r[c.k]}
-                            </span>
-                          ) : c.k === "name" ? (
-                            <span className="font-semibold text-brand-secondary">{r[c.k]}</span>
-                          ) : c.k === "decisionMakers" ? (
-                            <span className="max-w-[280px] truncate block" title={r[c.k] as string}>{r[c.k]}</span>
-                          ) : (
-                            String(r[c.k])
-                          )}
-                        </td>
-                      ))}
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
+                ))}
+              </tbody>
+            </table>
           </div>
 
           <div className="px-5 py-5 border-t border-black/[0.06] text-center">
