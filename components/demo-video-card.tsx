@@ -116,7 +116,7 @@ export function DemoVideoCard({ className }: DemoVideoCardProps) {
             <div className="hidden grid-cols-[2.2fr_0.75fr_1.1fr_1fr] items-center gap-3 rounded-[11px] border border-white/10 bg-white/[0.07] px-[18px] py-3 sm:grid">
               <div>
                 <div className="text-[13px] font-semibold text-white/[0.88]">
-                  Quillbrook Media
+                  Quillfen Media
                 </div>
                 <div className="mt-0.5 text-[11px] text-white/37">
                   Digital Marketing · Philadelphia, PA

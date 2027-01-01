@@ -23,7 +23,7 @@ type Row = {
 };
 
 const SAMPLE_ROWS: Row[] = [
-  { name: "Quillbrook Media", address: "12 Sample Street, Exampleville, PA 00000", phone: "+1 215-555-0112", website: "quillbrook.example", decisionMakers: "Nora Vellacott (owner) nora@quillbrook.example, Theo Brandvik (marketing director) theo@quillbrook.example", roleEmails: "info@quillbrook.example", reviews: 64, rating: 4.9, mainIndustry: "Marketing agency" },
+  { name: "Quillfen Media", address: "12 Sample Street, Exampleville, PA 00000", phone: "+1 215-555-0112", website: "quillfen.example", decisionMakers: "Nora Vellacott (owner) nora@quillfen.example, Theo Brandvik (marketing director) theo@quillfen.example", roleEmails: "info@quillfen.example", reviews: 64, rating: 4.9, mainIndustry: "Marketing agency" },
   { name: "Fernlatch Studio", address: "48 Placeholder Avenue, Exampleville, PA 00000", phone: "+1 215-555-0127", website: "fernlatch.example", decisionMakers: "Iris Quenby (founder) iris@fernlatch.example", roleEmails: "hello@fernlatch.example", reviews: 31, rating: 5.0, mainIndustry: "Marketing agency" },
   { name: "Marrowgate Creative", address: "305 Demo Road, Exampleville, PA 00000", phone: "+1 215-555-0134", website: "marrowgate.example", decisionMakers: "Callum Oyelaran (partner) callum@marrowgate.example, Petra Lindqvist (creative director)", roleEmails: "", reviews: 18, rating: 4.7, mainIndustry: "Marketing agency" },
   { name: "Tinwhistle Digital", address: "77 Specimen Lane, Exampleville, PA 00000", phone: "+1 215-555-0148", website: "tinwhistle.example", decisionMakers: "", roleEmails: "info@tinwhistle.example, sales@tinwhistle.example", reviews: 9, rating: 4.4, mainIndustry: "Marketing agency" },
