@@ -116,7 +116,7 @@ export function DemoVideoCard({ className }: DemoVideoCardProps) {
             <div className="hidden grid-cols-[2.2fr_0.75fr_1.1fr_1fr] items-center gap-3 rounded-[11px] border border-white/10 bg-white/[0.07] px-[18px] py-3 sm:grid">
               <div>
                 <div className="text-[13px] font-semibold text-white/[0.88]">
-                  Pixel Prodigies Agency
+                  Quillfen Media
                 </div>
                 <div className="mt-0.5 text-[11px] text-white/37">
                   Digital Marketing · Philadelphia, PA
@@ -140,7 +140,7 @@ export function DemoVideoCard({ className }: DemoVideoCardProps) {
             <div className="hidden grid-cols-[2.2fr_0.75fr_1.1fr_1fr] items-center gap-3 rounded-[11px] border border-white/[0.07] bg-white/[0.04] px-[18px] py-3 sm:grid">
               <div>
                 <div className="text-[13px] font-semibold text-white/80">
-                  Growth Digital Studios
+                  Fernlatch Studio
                 </div>
                 <div className="mt-0.5 text-[11px] text-white/34">
                   Marketing Agency · Philadelphia, PA
@@ -148,7 +148,7 @@ export function DemoVideoCard({ className }: DemoVideoCardProps) {
               </div>
               <div className="flex items-center gap-1">
                 <span className="text-amber-500">★</span>
-                <span className="text-[13px] font-semibold text-white/[0.72]">4.7</span>
+                <span className="text-[13px] font-semibold text-white/[0.72]">5.0</span>
               </div>
               <div>
                 <span className="inline-block rounded-full border border-emerald-500/24 bg-emerald-500/14 px-[11px] py-[3px] text-[12px] font-bold text-emerald-400">
@@ -164,7 +164,7 @@ export function DemoVideoCard({ className }: DemoVideoCardProps) {
             <div className="hidden grid-cols-[2.2fr_0.75fr_1.1fr_1fr] items-center gap-3 rounded-[11px] border border-white/[0.055] bg-white/[0.025] px-[18px] py-3 md:grid">
               <div>
                 <div className="text-[13px] font-semibold text-white/[0.72]">
-                  Northeast Creative Co.
+                  Marrowgate Creative
                 </div>
                 <div className="mt-0.5 text-[11px] text-white/30">
                   Creative Agency · Philadelphia, PA
@@ -172,7 +172,7 @@ export function DemoVideoCard({ className }: DemoVideoCardProps) {
               </div>
               <div className="flex items-center gap-1">
                 <span className="text-amber-500">★</span>
-                <span className="text-[13px] font-semibold text-white/65">4.5</span>
+                <span className="text-[13px] font-semibold text-white/65">4.7</span>
               </div>
               <div>
                 <span className="inline-block rounded-full border border-amber-500/24 bg-amber-500/13 px-[11px] py-[3px] text-[12px] font-bold text-amber-300">

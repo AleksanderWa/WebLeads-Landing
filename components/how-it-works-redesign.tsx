@@ -141,7 +141,7 @@ export function HowItWorksRedesign() {
               </span>
             </div>
             <h3 className="text-[17px] font-bold text-brand-secondary leading-[1.3] mb-2 text-balance">
-              Export a clean CSV before the meeting ends.
+              Export a clean CSV.
             </h3>
             <p className="text-[13.5px] text-brand-secondary/62 leading-[1.6]">
               Contacts with confidence-scored emails in the file. Import into Salesforce, HubSpot, or Pipedrive. Bill the client. Repeat.
