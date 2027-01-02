@@ -1,6 +1,6 @@
 ---
 title: "ZoomInfo Pricing Guide: What Buyers Should Know Before They Commit"
-seo_title: "ZoomInfo Pricing Guide 2026"
+seo_title: "ZoomInfo Pricing Guide 2027"
 seo_description: "ZoomInfo pricing is opaque, expensive, and usually enterprise focused. Here is what buyers should know before comparing alternatives."
 date: "2026-05-08"
 updated: "2026-12-30"

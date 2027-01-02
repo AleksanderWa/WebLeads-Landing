@@ -1,10 +1,10 @@
 ---
-title: "Best Sales Prospecting Tools for Cold Email & Outreach in 2026"
-seo_title: "Best Sales Prospecting Tools 2026"
+title: "Best Sales Prospecting Tools for Cold Email & Outreach in 2027"
+seo_title: "Best Sales Prospecting Tools 2027"
 seo_description: "Top sales prospecting tools for cold email, lead generation, and outreach. Compare email finders, automation platforms, and databases for B2B sales teams."
 date: "2026-04-20"
 updated: "2026-12-30"
-excerpt: "The best sales prospecting tools in 2026: websites to find leads, lead databases, email automation, email verification and multichannel outreach."
+excerpt: "The best sales prospecting tools in 2027: websites to find leads, lead databases, email automation, email verification and multichannel outreach."
 author: "WebLeads Team"
 tags: ["sales prospecting", "cold email", "sales tools", "lead generation", "outreach automation"]
 image: "https://8rmdw9if1vt4amdl.public.blob.vercel-storage.com/blog_best-sales-prospecting-tools.webp"
@@ -72,7 +72,7 @@ Monthly billing, checked December 2026. Hunter and HubSpot showed prices in euro
 | Smartlead | Prospecting + automation | $39-$379/mo | Lead finding, email and calling in one platform |
 | Hunter | Email finder | Free plan; €49-€299/mo | Email lookup at known companies |
 | ZoomInfo | Enterprise database | From $3,000 per year | Larger sales teams |
-| RocketReach | Contact lookup | See its [pricing page](https://rocketreach.co/pricing) | Looking up people you can name |
+| RocketReach | Contact lookup | $39-$169/mo | Looking up people you can name |
 | Lemlist | Email automation | $69/mo, or $109 per user/mo | Personalized cold email |
 | Mailshake | Email automation | $29-$99/mo | Simple email outreach |
 | Outreach | Enterprise automation | Not publicly listed | Large sales teams |
@@ -151,7 +151,7 @@ See also: [ZoomInfo alternatives](/alternatives/zoominfo-alternatives)
 ---
 
 #### RocketReach
-**Pricing:** See the plans on [RocketReach's pricing page](https://rocketreach.co/pricing).  
+**Pricing:** Essentials $39/mo, Pro $79/mo, Ultimate $169/mo, for one seat. See [RocketReach's pricing page](https://rocketreach.co/pricing).  
 **Best for:** Looking up people and companies you can name
 
 [RocketReach](https://rocketreach.co) is a contact lookup tool. It fits when you know who you want to reach, such as the operations director at a certain company, and need a way to contact them.

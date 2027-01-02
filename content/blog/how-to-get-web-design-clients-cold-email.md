@@ -115,7 +115,7 @@ Try simple patterns. If the owner is John Smith and the domain is smithplumbing.
 - john.smith@smithplumbing.com
 - jsmith@smithplumbing.com
 
-Use a free email finder like Hunter.io or RocketReach to verify these addresses. They'll tell you if an email is valid.
+Use an email verifier like Hunter.io to check these addresses. It will tell you which ones it can confirm.
 
 **Time per business:** 3-5 minutes. Most of the time you'll find something.
 
