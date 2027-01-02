@@ -1,6 +1,6 @@
 ---
-title: "Best Sales Prospecting Tools for Cold Email & Outreach in 2026"
-seo_title: "Best Sales Prospecting Tools 2026"
+title: "Best Sales Prospecting Tools for Cold Email & Outreach in 2027"
+seo_title: "Best Sales Prospecting Tools 2027"
 seo_description: "Top sales prospecting tools for cold email, lead generation, and outreach. Compare email finders, automation platforms, and databases for B2B sales teams."
 date: "2026-04-20"
 updated: "2026-12-30"

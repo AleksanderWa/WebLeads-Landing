@@ -1,5 +1,5 @@
 ---
-title: "Lusha Alternatives for Local Lead Generation (2026)"
+title: "Lusha Alternatives for Local Lead Generation (2027)"
 seo_title: "Lusha Alternatives for Local Lead Generation"
 seo_description: "Compare Lusha with 7 alternatives for local lead generation. Pricing, free plans, feature breakdown and an honest verdict on which tool fits."
 date: "2026-03-24"

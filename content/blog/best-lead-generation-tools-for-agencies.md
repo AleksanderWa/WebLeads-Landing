@@ -1,6 +1,6 @@
 ---
-title: "Best Lead Generation Tools for Agencies in 2026"
-seo_title: "Best Lead Generation Tools for Agencies 2026"
+title: "Best Lead Generation Tools for Agencies in 2027"
+seo_title: "Best Lead Generation Tools for Agencies 2027"
 seo_description: "Top lead generation tools for agencies: Apollo, ZoomInfo, Hunter.io, RocketReach, and more. Compare pricing, features, and which is best for agencies."
 date: "2026-05-19"
 updated: "2026-12-30"

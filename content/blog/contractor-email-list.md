@@ -1,6 +1,6 @@
 ---
 title: "How to Build a Contractor Email List (Without Buying Stale Data)"
-seo_title: "How to Build a Contractor Email List in 2026"
+seo_title: "How to Build a Contractor Email List in 2027"
 seo_description: "How to build a contractor email list from Google Maps: pick a trade and city, qualify each business, find the decision maker and check the email."
 date: "2026-04-22"
 updated: "2026-12-30"
