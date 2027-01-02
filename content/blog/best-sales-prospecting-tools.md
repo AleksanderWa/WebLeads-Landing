@@ -4,7 +4,7 @@ seo_title: "Best Sales Prospecting Tools 2027"
 seo_description: "Top sales prospecting tools for cold email, lead generation, and outreach. Compare email finders, automation platforms, and databases for B2B sales teams."
 date: "2026-04-20"
 updated: "2026-12-30"
-excerpt: "The best sales prospecting tools in 2026: websites to find leads, lead databases, email automation, email verification and multichannel outreach."
+excerpt: "The best sales prospecting tools in 2027: websites to find leads, lead databases, email automation, email verification and multichannel outreach."
 author: "WebLeads Team"
 tags: ["sales prospecting", "cold email", "sales tools", "lead generation", "outreach automation"]
 image: "https://8rmdw9if1vt4amdl.public.blob.vercel-storage.com/blog_best-sales-prospecting-tools.webp"

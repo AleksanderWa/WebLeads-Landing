@@ -165,7 +165,7 @@ Most of these tools find local businesses from a search. Hunter is the exception
 
 ---
 
-## The Right Stack for Local Prospecting in 2026
+## The Right Stack for Local Prospecting in 2027
 
 If you're doing local B2B outreach, here's the minimal viable stack:
 
